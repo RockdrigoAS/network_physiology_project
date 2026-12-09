@@ -1,404 +1,492 @@
-source,target,sign,grade,channel_type,edge_kind,layer,block,mechanism,source_ref,status,note
-CRH,POMC,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-POMC,ACTH,1,1,humoral,M-M,physiological,corticotropo,proteolisis,,audited,construida
-POMC,alpha-MSH,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-POMC,beta-endorphin,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-POMC,Lipotropins,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-ACTH,Cortisol,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-ACTH,DHEA,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-Cortisol,CRH,-1,1,humoral,M-M,physiological,corticotropo,feedback largo,,audited,construida
-Cortisol,POMC,-1,1,humoral,M-M,physiological,corticotropo,hipofisario,,audited,construida
-Cortisol,ACTH,-1,1,humoral,M-M,physiological,corticotropo,Boron: inhibe liberacion de ACTH almacenada,,audited,construida
-Angiotensinogen,Angiotensin I,1,1,humoral,M-M,physiological,corticotropo,via Renina (nodo),,audited,construida
-Angiotensin I,Angiotensin II,1,1,humoral,M-M,physiological,corticotropo,via ECA (nodo),,audited,construida
-Angiotensin II,Aldosterone,1,1,humoral,M-M,physiological,corticotropo,,,audited,construida
-Aldosterone,Renin,-1,1,humoral,M-M,physiological,corticotropo,feedback largo,,audited,construida
-Angiotensin II,Renin,-1,1,humoral,M-M,physiological,corticotropo,feedback corto,,audited,construida
-ACTH,Aldosterone,1,1,humoral,M-M,physiological,corticotropo,"cross-loop, debil",,audited,construida
-TRH,TSH,1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-TSH,T4,1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-T4,TSH,-1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-T4,TRH,-1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-T4,T3,1,1,humoral,M-M,physiological,tirotropo,via D1/D2,,audited,construida
-T4,rT3,1,1,humoral,M-M,physiological,tirotropo,via D3,,audited,construida
-T3,TSH,-1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-T3,TRH,-1,1,humoral,M-M,physiological,tirotropo,,,audited,construida
-TSH,T3,1,1,humoral,M-M,physiological,tirotropo,"debil, aporte tiroideo directo",,audited,construida
-Cortisol,D2,-1,1,humoral,M-M,physiological,tirotropo,CROSS corticotropo; suprime conversion activa,,audited,construida
-Cortisol,D3,1,1,humoral,M-M,physiological,tirotropo,CROSS corticotropo; euthyroid sick,,audited,construida
-TSH,D2,1,1,humoral,M-M,physiological,tirotropo,hipofisario,,audited,construida
-GHRH,GH,1,1,humoral,M-M,physiological,somatotropo,,,audited,construida
-Somatostatin,GH,-1,1,humoral,M-M,physiological,somatotropo,,,audited,construida
-Ghrelin,GH,1,1,humoral,M-M,physiological,somatotropo,,,audited,construida
-GH,IGF-1,1,1,humoral,M-M,physiological,somatotropo,hepatico,,audited,construida
-IGF-1,GHRH,-1,1,humoral,M-M,physiological,somatotropo,feedback largo,,audited,construida
-IGF-1,GH,-1,1,humoral,M-M,physiological,somatotropo,feedback largo,,audited,construida
-IGF-1,Somatostatin,1,1,humoral,M-M,physiological,somatotropo,,,audited,construida
-Glucose,Insulin,1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Glucose,Glucagon,-1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Protein load,Glucagon,1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Protein load,Insulin,1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-GLP-1,Insulin,1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-GLP-1,Glucagon,-1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-GIP,Insulin,1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Somatostatin,Insulin,-1,1,humoral,M-M,physiological,pancreatico,paracrino intra-islote,,audited,construida
-Somatostatin,Glucagon,-1,1,humoral,M-M,physiological,pancreatico,paracrino,,audited,construida
-Glucagon,Insulin,1,1,humoral,M-M,physiological,pancreatico,alfa->beta,,audited,construida
-Insulin,Glucagon,-1,1,humoral,M-M,physiological,pancreatico,beta->alfa,,audited,construida
-Insulin,Somatostatin,1,1,humoral,M-M,physiological,pancreatico,beta->delta,,audited,construida
-Insulin,Amylin,1,1,humoral,M-M,physiological,pancreatico,co-secrecion,,audited,construida
-Amylin,Glucagon,-1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Ghrelin,Insulin,-1,1,humoral,M-M,physiological,pancreatico,,,audited,construida
-Insulin,Glucose,-1,1,humoral,M-M,physiological,pancreatico,captura tisular,,audited,construida
-Glucagon,Glucose,1,1,humoral,M-M,physiological,pancreatico,gluconeogenesis/glucogenolisis hepatica,,audited,construida
-Amylin,gi_motility,-1,2,humoral,M-P,physiological,pancreatico,cruza a P; nodo P inexistente,,audited,documentada
-Dopamine,Prolactin,-1,1,humoral,M-M,physiological,prolactina,,,audited,construida
-TRH,Prolactin,1,1,humoral,M-M,physiological,prolactina,,,audited,construida
-Prolactin,Dopamine,1,1,humoral,M-M,physiological,prolactina,feedback corto,,audited,construida
-GnRH,LH,1,1,humoral,M-M,physiological,gonadotropo,,,audited,construida
-GnRH,FSH,1,1,humoral,M-M,physiological,gonadotropo,,,audited,construida
-LH,Testosterone,1,1,humoral,M-M,physiological,gonadotropo,Leydig; en mujer LH->androstenediona->E2 (teca),,audited,construida
-LH,Progesterone,1,1,humoral,M-M,physiological,gonadotropo,cuerpo luteo,,audited,construida
-FSH,Estradiol,1,1,humoral,M-M,physiological,gonadotropo,aromatizacion granulosa,,audited,construida
-FSH,Inhibin,1,1,humoral,M-M,physiological,gonadotropo,,,audited,construida
-FSH,Activin,1,1,humoral,M-M,physiological,gonadotropo,,,audited,construida
-Testosterone,GnRH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Testosterone,LH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Estradiol,GnRH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Estradiol,LH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Estradiol,FSH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Progesterone,GnRH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Progesterone,LH,-1,1,humoral,M-M,physiological,gonadotropo,feedback largo,,audited,construida
-Inhibin,FSH,-1,1,humoral,M-M,physiological,gonadotropo,selectivo FSH,,audited,construida
-Activin,FSH,1,1,humoral,M-M,physiological,gonadotropo,selectivo FSH,,audited,construida
-Testosterone,DHT,1,1,humoral,M-M,physiological,gonadotropo,via 5a-reductasa,,audited,construida
-Testosterone,Estradiol,1,1,humoral,M-M,physiological,gonadotropo,via Aromatasa,,audited,construida
-Androstenedione,Estradiol,1,1,humoral,M-M,physiological,gonadotropo,via Aromatasa; embebida,,audited,construida
-Insulin,Aromatase,1,1,humoral,M-M,physiological,gonadotropo,CROSS pancreatico; adiposo; PCOS,,audited,construida
-Noradrenaline,CRH,1,1,humoral,M-M,physiological,SNA,locus coeruleus,,audited,construida
-Adrenaline,Glucagon,1,1,humoral,M-M,physiological,SNA,,,audited,construida
-Adrenaline,Insulin,-1,1,humoral,M-M,physiological,SNA,,,audited,construida
-Noradrenaline,Glucagon,1,1,humoral,M-M,physiological,SNA,,,audited,construida
-Noradrenaline,Insulin,-1,1,humoral,M-M,physiological,SNA,,,audited,construida
-Adrenaline,GH,1,1,humoral,M-M,physiological,SNA,,,audited,construida
-Acetylcholine,acute_inflammation,-1,2,humoral,M-P,physiological,SNA,via colinergica antiinflam; modulo inmune inexistente,,audited,documentada
-Prolactin,GnRH,-1,2,humoral,M-M,physiological,prolactina/gonadotropo,hiperPRL inhibe pulsatilidad GnRH,,audited,documentada_construible
-Prolactin,LH,-1,2,humoral,M-M,physiological,prolactina/gonadotropo,hipofisario directo,,audited,documentada_construible
-DHEA,Testosterone,1,2,humoral,M-M,physiological,corticotropo/gonadotropo,conversion periferica,,audited,documentada_construible
-Prolactin,Cortisol,1,3,humoral,M-M,physiological,prolactina,"debil, auditar",,audited,documentada_pendiente
-Prolactin,immune_effector_activity,1,3,humoral,M-M,physiological,prolactina,T-reg/linfocitos; modulo inmune,,audited,documentada_pendiente
-Angiotensin II,arterial_tone,1,1,humoral,M-P,physiological,cardiovascular,vasoconstriccion directa (AT1),,audited,
-Angiotensin II,myocardial_integrity,-1,3,humoral,M-P,physiological,cardiovascular,remodelado/hipertrofia cronica,,audited,
-Aldosterone,matrix_deposition,1,2,humoral,M-P,physiological,cardiovascular,fibrosis miocardica (locus=miocardio),,audited,
-Noradrenaline,arterial_tone,1,1,wiring,M-P,physiological,cardiovascular,vasoconstriccion alfa1,,audited,
-Noradrenaline,cardiac_chronotropy,1,1,wiring,M-P,physiological,cardiovascular,cronotropia beta1,,audited,
-Noradrenaline,cardiac_inotropy,1,1,wiring,M-P,physiological,cardiovascular,inotropia beta1,,audited,
-Noradrenaline,venous_tone,1,2,wiring,M-P,physiological,cardiovascular,venoconstriccion alfa,,audited,
-Adrenaline,cardiac_chronotropy,1,1,humoral,M-P,physiological,cardiovascular,beta1 (medula adrenal),,audited,
-Adrenaline,cardiac_inotropy,1,1,humoral,M-P,physiological,cardiovascular,beta1 (medula adrenal),,audited,
-Adrenaline,arterial_tone,0,2,humoral,M-P,physiological,cardiovascular,alfa1 vasoconstriccion vs beta2 vasodilatacion segun lecho,,audited,
-Acetylcholine,cardiac_chronotropy,-1,1,wiring,M-P,physiological,cardiovascular,M2 vagal (bradicardia),,audited,
-Acetylcholine,cardiac_conduction,-1,1,wiring,M-P,physiological,cardiovascular,enlentece conduccion AV,,audited,
-Acetylcholine,cardiac_inotropy,-1,2,wiring,M-P,physiological,cardiovascular,M2 auricular,,audited,
-Nitric oxide,arterial_tone,-1,1,humoral,M-P,physiological,cardiovascular,vasodilatacion (cGMP),,audited,
-Endothelin-1,arterial_tone,1,1,humoral,M-P,physiological,cardiovascular,vasoconstriccion (ETA),,audited,
-Vasopressin,arterial_tone,1,2,humoral,M-P,physiological,cardiovascular,V1 vasoconstriccion,,audited,
-ANP,arterial_tone,-1,2,humoral,M-P,physiological,cardiovascular,vasodilatacion,,audited,
-BNP,arterial_tone,-1,2,humoral,M-P,physiological,cardiovascular,vasodilatacion,,audited,
-Bradykinin,arterial_tone,-1,2,humoral,M-P,physiological,cardiovascular,vasodilatacion via NO/prostaciclina,,audited,
-Cortisol,arterial_tone,1,2,humoral,M-P,physiological,cardiovascular,permisivo sobre catecolaminas; efecto mineralocorticoide,,audited,
-T3,cardiac_chronotropy,1,1,humoral,M-P,physiological,cardiovascular,taquicardia tiroidea,,audited,
-T3,cardiac_inotropy,1,1,humoral,M-P,physiological,cardiovascular,inotropia tiroidea,,audited,
-T3,arterial_tone,-1,2,humoral,M-P,physiological,cardiovascular,baja resistencia periferica,,audited,
-Angiotensin II,glomerular_filtration,0,2,humoral,M-P,physiological,renal,constriccion eferente (preserva TFG) vs caida de flujo renal,,audited,
-Noradrenaline,glomerular_filtration,-1,2,wiring,M-P,physiological,renal,vasoconstriccion renal simpatica,,audited,
-ANP,glomerular_filtration,1,2,humoral,M-P,physiological,renal,dilatacion aferente + constriccion eferente,,audited,
-Nitric oxide,glomerular_filtration,1,2,humoral,M-P,physiological,renal,vasodilatacion aferente,,audited,
-Endothelin-1,glomerular_filtration,-1,2,humoral,M-P,physiological,renal,vasoconstriccion renal,,audited,
-Angiotensin II,sodium_excretion,-1,1,humoral,M-P,physiological,renal,reabsorcion proximal de Na+,,audited,
-Aldosterone,sodium_excretion,-1,1,humoral,M-P,physiological,renal,reabsorcion distal de Na+ (ENaC),,audited,
-Cortisol,sodium_excretion,-1,2,humoral,M-P,physiological,renal,efecto mineralocorticoide (modulado por 11b-HSD2),,audited,
-Aldosterone,potassium_excretion,1,1,humoral,M-P,physiological,renal,secrecion distal de K+,,audited,
-ANP,sodium_excretion,1,1,humoral,M-P,physiological,renal,natriuresis,,audited,
-BNP,sodium_excretion,1,2,humoral,M-P,physiological,renal,natriuresis,,audited,
-Vasopressin,water_excretion,-1,1,humoral,M-P,physiological,renal,antidiuresis V2 (acuaporina-2),,audited,
-Aldosterone,urinary_pH,-1,2,humoral,M-P,physiological,renal,secrecion distal de H+ (acidifica orina),,audited,
-Angiotensin II,glomerular_barrier,-1,2,humoral,M-P,physiological,renal,hipertension glomerular -> proteinuria,,audited,
-Angiotensin II,renal_integrity,-1,2,humoral,M-P,physiological,renal,dano por hiperfiltracion/remodelado,,audited,
-Aldosterone,renal_integrity,-1,3,humoral,M-P,physiological,renal,fibrosis/esclerosis renal,,audited,
-Nitric oxide,renal_integrity,1,3,humoral,M-P,physiological,renal,perfusion protectora (debil),,audited,
-Nitric oxide,ureteral_tone,-1,3,humoral,M-P,physiological,renal,relajacion de musculo liso ureteral,,audited,
-Insulin,peripheral_glucose_uptake,1,1,humoral,M-P,physiological,metabolico,captacion GLUT4,,audited,
-Insulin,hepatic_glucose_production,-1,1,humoral,M-P,physiological,metabolico,suprime produccion hepatica,,audited,
-Glucagon,hepatic_glucose_production,1,1,humoral,M-P,physiological,metabolico,glucogenolisis/gluconeogenesis,,audited,
-Cortisol,hepatic_glucose_production,1,1,humoral,M-P,physiological,metabolico,gluconeogenesis,,audited,
-Adrenaline,hepatic_glucose_production,1,1,humoral,M-P,physiological,metabolico,glucogenolisis,,audited,
-GH,hepatic_glucose_production,1,2,humoral,M-P,physiological,metabolico,efecto diabetogeno,,audited,
-T3,hepatic_glucose_production,1,2,humoral,M-P,physiological,metabolico,mayor recambio de glucosa,,audited,
-Cortisol,peripheral_glucose_uptake,-1,2,humoral,M-P,physiological,metabolico,resistencia periferica,,audited,
-Cortisol,insulin_sensitivity,-1,1,humoral,M-P,physiological,metabolico,induce resistencia,,audited,
-GH,insulin_sensitivity,-1,2,humoral,M-P,physiological,metabolico,resistencia,,audited,
-Adiponectin,insulin_sensitivity,1,1,humoral,M-P,physiological,metabolico,mejora sensibilidad,,audited,
-Leptin,insulin_sensitivity,1,2,humoral,M-P,physiological,metabolico,mejora sensibilidad (central),,audited,
-Insulin,plasma_lipids,-1,2,humoral,M-P,physiological,metabolico,aclaramiento/almacenamiento (LPL),,audited,
-Cortisol,plasma_lipids,1,2,humoral,M-P,physiological,metabolico,lipolisis/dislipidemia,,audited,
-T3,plasma_lipids,-1,2,humoral,M-P,physiological,metabolico,aumenta aclaramiento de LDL,,audited,
-HMG-CoA reductase,plasma_lipids,1,1,humoral,M-P,physiological,metabolico,sintesis de colesterol,,audited,
-Adiponectin,plasma_lipids,-1,2,humoral,M-P,physiological,metabolico,mejora perfil lipidico,,audited,
-Insulin,hepatic_lipid_content,1,2,humoral,M-P,physiological,metabolico,lipogenesis de novo,,audited,
-Adiponectin,hepatic_lipid_content,-1,2,humoral,M-P,physiological,metabolico,oxidacion de AG hepatica,,audited,
-Leptin,energy_expenditure,1,2,humoral,M-P,physiological,metabolico,termogenesis,,audited,
-T3,energy_expenditure,1,1,humoral,M-P,physiological,metabolico,TMB/termogenesis,,audited,
-Adrenaline,energy_expenditure,1,2,humoral,M-P,physiological,metabolico,termogenesis beta3,,audited,
-Xanthine oxidase,urate_production,1,1,humoral,M-P,physiological,metabolico,oxidacion de purinas,,audited,
-Acetylcholine,bronchial_tone,1,1,wiring,M-P,physiological,respiratorio,M3 broncoconstriccion (vagal),,audited,
-Adrenaline,bronchial_tone,-1,1,humoral,M-P,physiological,respiratorio,beta2 broncodilatacion,,audited,
-Histamine,bronchial_tone,1,1,humoral,M-P,physiological,respiratorio,H1 broncoconstriccion,,audited,
-Leukotriene B4,bronchial_tone,1,2,humoral,M-P,physiological,respiratorio,leucotrienos -> broncoconstriccion,,audited,
-Nitric oxide,bronchial_tone,-1,2,humoral,M-P,physiological,respiratorio,relajacion NANC,,audited,
-Acetylcholine,mucociliary_clearance,1,3,wiring,M-P,physiological,respiratorio,secrecion mucosa colinergica,,audited,
-Bradykinin,cough_reflex,1,2,humoral,M-P,physiological,respiratorio,sensibiliza aferentes tusigenos,,audited,
-Secretin,bile_flow,1,2,humoral,M-P,physiological,hepatobiliar,coleresis ductal (bicarbonato),,audited,
-CCK,gallbladder_emptying,1,1,humoral,M-P,physiological,hepatobiliar,contraccion vesicular,,audited,
-Acetylcholine,gallbladder_emptying,1,2,wiring,M-P,physiological,hepatobiliar,estimulo vagal,,audited,
-CCK,biliary_tone,-1,2,humoral,M-P,physiological,hepatobiliar,relaja esfinter de Oddi,,audited,
-Nitric oxide,biliary_tone,-1,3,humoral,M-P,physiological,hepatobiliar,relajacion musculo liso biliar,,audited,
-Insulin,hepatic_synthesis,1,2,humoral,M-P,physiological,hepatobiliar,sintesis proteica,,audited,
-Cortisol,hepatic_synthesis,1,3,humoral,M-P,physiological,hepatobiliar,sintesis hepatica (fase aguda/enzimatica),,audited,
-Cortisol,biotransformation,1,2,humoral,M-P,physiological,hepatobiliar,induce CYP,,audited,
-T3,biotransformation,1,3,humoral,M-P,physiological,hepatobiliar,induce enzimas de biotransformacion,,audited,
-Glucagon,ureagenesis,1,2,humoral,M-P,physiological,hepatobiliar,catabolismo proteico -> urea,,audited,
-Cortisol,ureagenesis,1,3,humoral,M-P,physiological,hepatobiliar,catabolismo proteico,,audited,
-Insulin,ureagenesis,-1,3,humoral,M-P,physiological,hepatobiliar,efecto anabolico,,audited,
-Acetylcholine,gastric_secretion,1,1,wiring,M-P,physiological,digestivo,M3 vagal,,audited,
-Histamine,gastric_secretion,1,1,humoral,M-P,physiological,digestivo,H2 (ECL/parietal),,audited,
-Gastrin,gastric_secretion,1,1,humoral,M-P,physiological,digestivo,estimulo de celulas parietales,,audited,
-Somatostatin,gastric_secretion,-1,1,humoral,M-P,physiological,digestivo,inhibe secrecion acida,,audited,
-Secretin,gastric_secretion,-1,2,humoral,M-P,physiological,digestivo,inhibe secrecion acida,,audited,
-Prostaglandin E2,gastric_secretion,-1,2,humoral,M-P,physiological,digestivo,inhibe secrecion acida (EP3),,audited,
-Prostaglandin E2,gastric_mucosal_integrity,1,1,humoral,M-P,physiological,digestivo,citoproteccion (moco/bicarbonato/flujo),,audited,
-Nitric oxide,gastric_mucosal_integrity,1,2,humoral,M-P,physiological,digestivo,flujo mucoso/citoproteccion,,audited,
-Acetylcholine,gi_motility,1,1,wiring,M-P,physiological,digestivo,M3 procinetico,,audited,
-Motilin,gi_motility,1,1,humoral,M-P,physiological,digestivo,complejo motor migratorio,,audited,
-Serotonin,gi_motility,1,2,humoral,M-P,physiological,digestivo,5-HT procinetico,,audited,
-Dopamine,gi_motility,-1,2,humoral,M-P,physiological,digestivo,D2 inhibe,,audited,
-Nitric oxide,gi_motility,-1,2,humoral,M-P,physiological,digestivo,relajacion NANC (receptiva),,audited,
-Secretin,pancreatic_exocrine_secretion,1,1,humoral,M-P,physiological,digestivo,bicarbonato ductal,,audited,
-CCK,pancreatic_exocrine_secretion,1,1,humoral,M-P,physiological,digestivo,enzimas pancreaticas,,audited,
-Acetylcholine,pancreatic_exocrine_secretion,1,2,wiring,M-P,physiological,digestivo,vagal,,audited,
-Leptin,appetite,-1,1,humoral,M-P,physiological,digestivo,anorexigeno,,audited,
-Ghrelin,appetite,1,1,humoral,M-P,physiological,digestivo,orexigeno,,audited,
-CCK,appetite,-1,2,humoral,M-P,physiological,digestivo,saciedad,,audited,
-PYY,appetite,-1,2,humoral,M-P,physiological,digestivo,saciedad,,audited,
-GLP-1,appetite,-1,2,humoral,M-P,physiological,digestivo,saciedad,,audited,
-Insulin,appetite,-1,3,humoral,M-P,physiological,digestivo,saciedad central,,audited,
-alpha-glucosidase,carbohydrate_digestion,1,1,humoral,M-P,physiological,digestivo,hidrolisis de disacaridos (blanco acarbosa),,audited,
-alpha-amylase,carbohydrate_digestion,1,1,humoral,M-P,physiological,digestivo,hidrolisis de almidon,,audited,
-Lipase,lipid_digestion,1,1,humoral,M-P,physiological,digestivo,hidrolisis de TG (blanco orlistat),,audited,
-GLP-2,intestinal_barrier_permeability,-1,2,humoral,M-P,physiological,digestivo,trofismo intestinal (reduce permeabilidad),,audited,
-Acetylcholine,salivation,1,1,wiring,M-P,physiological,digestivo,M3 parasimpatico,,audited,
-Noradrenaline,salivation,1,2,wiring,M-P,physiological,digestivo,simpatico (saliva viscosa),,audited,
-Nrf2,antioxidant_capacity,1,1,humoral,M-P,physiological,redox,programa antioxidante (ARE),,audited,
-ROS,oxidative_damage,1,1,humoral,M-P,physiological,redox,especies reactivas danan lipidos/proteinas,,audited,
-iNOS,oxidative_damage,1,2,humoral,M-P,physiological,redox,NO/peroxinitrito (dano nitrosativo),,audited,
-NF-kB,acute_inflammation,1,1,humoral,M-P,physiological,inflamacion,TF pro-inflamatorio maestro,,audited,
-NF-kB,chronic_inflammation,1,2,humoral,M-P,physiological,inflamacion,inflamacion sostenida,,audited,
-Cortisol,acute_inflammation,-1,1,humoral,M-P,physiological,inflamacion,inhibe NF-kB / induce IL-10,,audited,
-Histamine,acute_inflammation,1,1,humoral,M-P,physiological,inflamacion,permeabilidad vascular/mastocito,,audited,
-Prostaglandin E2,acute_inflammation,1,2,humoral,M-P,physiological,inflamacion,vasodilatacion/dolor,,audited,
-Leukotriene B4,acute_inflammation,1,2,humoral,M-P,physiological,inflamacion,quimiotaxis,,audited,
-Bradykinin,acute_inflammation,1,2,humoral,M-P,physiological,inflamacion,permeabilidad/dolor,,audited,
-Cortisol,immune_effector_activity,-1,1,humoral,M-P,physiological,inflamacion,inmunosupresion,,audited,
-Cortisol,adaptive_immune_activity,-1,1,humoral,M-P,physiological,inflamacion,inmunosupresion,,audited,
-Histamine,allergic_response,1,1,humoral,M-P,physiological,inflamacion,H1,,audited,
-Leukotriene B4,allergic_response,1,2,humoral,M-P,physiological,inflamacion,cisteinil-LT,,audited,
-EPO,erythropoiesis,1,1,humoral,M-P,physiological,hematologico,estimula progenitores eritroides,,audited,
-Testosterone,erythropoiesis,1,2,humoral,M-P,physiological,hematologico,androgenos estimulan eritropoyesis,,audited,
-TPO,thrombopoiesis,1,1,humoral,M-P,physiological,hematologico,estimula megacariocitos,,audited,
-Cortisol,leukopoiesis,1,3,humoral,M-P,physiological,hematologico,neutrofilia por demarginacion,,audited,
-Thrombin,coagulation,1,1,humoral,M-P,physiological,hematologico,fibrinogeno -> fibrina,,audited,
-Estradiol,coagulation,1,2,humoral,M-P,physiological,hematologico,estado procoagulante,,audited,
-Thrombin,platelet_aggregation,1,1,humoral,M-P,physiological,hematologico,activa plaquetas (PAR),,audited,
-Thromboxane,platelet_aggregation,1,1,humoral,M-P,physiological,hematologico,agregante (TP),,audited,
-Prostacyclin,platelet_aggregation,-1,1,humoral,M-P,physiological,hematologico,antiagregante (IP),,audited,
-Nitric oxide,platelet_aggregation,-1,2,humoral,M-P,physiological,hematologico,antiagregante (cGMP),,audited,
-Serotonin,platelet_aggregation,1,2,humoral,M-P,physiological,hematologico,amplifica agregacion,,audited,
-tPA,fibrinolysis,1,1,humoral,M-P,physiological,hematologico,plasminogeno -> plasmina,,audited,
-Hepcidin,iron_status,-1,1,humoral,M-P,physiological,hematologico,bloquea ferroportina (reduce hierro),,audited,
-beta-endorphin,nociception,-1,1,humoral,M-P,physiological,neuroconductual,analgesia opioide,,audited,
-Prostaglandin E2,nociception,1,1,humoral,M-P,physiological,neuroconductual,sensibiliza nociceptores,,audited,
-Bradykinin,nociception,1,2,humoral,M-P,physiological,neuroconductual,activa nociceptores,,audited,
-GABA,nociception,-1,2,wiring,M-P,physiological,neuroconductual,inhibicion espinal,,audited,
-Serotonin,nociception,-1,3,humoral,M-P,physiological,neuroconductual,modulacion descendente,,audited,
-Melatonin,sleep,1,1,humoral,M-P,physiological,neuroconductual,promueve sueno,,audited,
-GABA,sleep,1,1,wiring,M-P,physiological,neuroconductual,hipnotico (GABA-A),,audited,
-Histamine,sleep,-1,2,humoral,M-P,physiological,neuroconductual,vigilia (antihistaminicos sedan),,audited,
-Cortisol,sleep,-1,2,humoral,M-P,physiological,neuroconductual,alerta,,audited,
-Serotonin,affect,1,1,humoral,M-P,physiological,neuroconductual,animo,,audited,
-Dopamine,affect,1,2,wiring,M-P,physiological,neuroconductual,recompensa,,audited,
-Noradrenaline,affect,1,2,wiring,M-P,physiological,neuroconductual,animo/arousal,,audited,
-GABA,anxiety,-1,1,wiring,M-P,physiological,neuroconductual,ansiolitico,,audited,
-Serotonin,anxiety,-1,2,humoral,M-P,physiological,neuroconductual,ansiolitico,,audited,
-Noradrenaline,anxiety,1,2,wiring,M-P,physiological,neuroconductual,arousal,,audited,
-Cortisol,anxiety,1,2,humoral,M-P,physiological,neuroconductual,estres,,audited,
-GABA,seizure_threshold,1,1,wiring,M-P,physiological,neuroconductual,eleva umbral (anticonvulsivo),,audited,
-Glutamate,seizure_threshold,-1,1,wiring,M-P,physiological,neuroconductual,excitatorio baja umbral,,audited,
-Glutamate,neuronal_integrity,-1,1,wiring,M-P,physiological,neuroconductual,excitotoxicidad,,audited,
-BDNF,neuronal_integrity,1,2,humoral,M-P,physiological,neuroconductual,neurotrofico,,audited,
-Acetylcholine,cognition_memory,1,1,wiring,M-P,physiological,neuroconductual,colinergico (anti-Alzheimer),,audited,
-BDNF,cognition_memory,1,2,humoral,M-P,physiological,neuroconductual,plasticidad sinaptica,,audited,
-Cortisol,cognition_memory,-1,2,humoral,M-P,physiological,neuroconductual,estres cronico,,audited,
-Dopamine,locomotor_activity,1,1,wiring,M-P,physiological,neuroconductual,nigroestriatal,,audited,
-PTH,bone_resorption,1,1,humoral,M-P,physiological,musculoesqueletico,moviliza calcio (osteoclastos),,audited,
-Calcitonin,bone_resorption,-1,1,humoral,M-P,physiological,musculoesqueletico,inhibe osteoclastos,,audited,
-Cortisol,bone_resorption,1,2,humoral,M-P,physiological,musculoesqueletico,osteoporosis glucocorticoidea,,audited,
-Estradiol,bone_resorption,-1,1,humoral,M-P,physiological,musculoesqueletico,inhibe resorcion,,audited,
-T3,bone_resorption,1,3,humoral,M-P,physiological,musculoesqueletico,recambio oseo acelerado,,audited,
-Calcitriol,bone_formation,1,2,humoral,M-P,physiological,musculoesqueletico,mineralizacion (absorcion de Ca),,audited,
-Estradiol,bone_formation,1,2,humoral,M-P,physiological,musculoesqueletico,protege hueso,,audited,
-Testosterone,bone_formation,1,2,humoral,M-P,physiological,musculoesqueletico,anabolico oseo,,audited,
-IGF-1,bone_formation,1,2,humoral,M-P,physiological,musculoesqueletico,anabolico,,audited,
-Acetylcholine,skeletal_muscle_tone,1,1,wiring,M-P,physiological,musculoesqueletico,placa motora (NMJ),,audited,
-GABA,skeletal_muscle_tone,-1,2,wiring,M-P,physiological,musculoesqueletico,relajante central (espinal),,audited,
-FSH,spermatogenesis,1,1,humoral,M-P,physiological,reproductivo,celulas de Sertoli,,audited,
-Testosterone,spermatogenesis,1,1,humoral,M-P,physiological,reproductivo,androgeno intratesticular,,audited,
-Estradiol,spermatogenesis,-1,3,humoral,M-P,physiological,reproductivo,exceso suprime el eje,,audited,
-Oxytocin,uterine_tone,1,1,humoral,M-P,physiological,reproductivo,contraccion uterina,,audited,
-Prostaglandin E2,uterine_tone,1,2,humoral,M-P,physiological,reproductivo,contraccion (dismenorrea),,audited,
-Estradiol,uterine_tone,1,2,humoral,M-P,physiological,reproductivo,excitabilidad/receptores de oxitocina,,audited,
-Progesterone,uterine_tone,-1,1,humoral,M-P,physiological,reproductivo,quiescencia uterina,,audited,
-Nitric oxide,uterine_tone,-1,2,humoral,M-P,physiological,reproductivo,tocolitico,,audited,
-Prolactin,lactation,1,1,humoral,M-P,physiological,reproductivo,sintesis de leche,,audited,
-Oxytocin,lactation,1,1,humoral,M-P,physiological,reproductivo,eyeccion de leche,,audited,
-TGF-beta,tissue_repair,1,1,humoral,M-P,physiological,tisular,cicatrizacion/granulacion,,audited,
-IGF-1,tissue_repair,1,2,humoral,M-P,physiological,tisular,anabolico tisular,,audited,
-TGF-beta,matrix_deposition,1,1,humoral,M-P,physiological,tisular,profibrotico maestro,,audited,
-Cortisol,matrix_deposition,-1,2,humoral,M-P,physiological,tisular,inhibe sintesis de colageno,,audited,
-IGF-1,cell_proliferation,1,2,humoral,M-P,physiological,tisular,mitogeno,,audited,
-Estradiol,cell_proliferation,1,2,humoral,M-P,physiological,tisular,proliferacion hormono-dependiente,,audited,
-eNOS,Nitric oxide,1,1,humoral,M-M,physiological,cardiovascular,produccion de NO (§5.5a),,audited,
-Acetylcholine,eNOS,1,1,wiring,M-M,physiological,cardiovascular,M3 endotelial activa eNOS,,audited,
-Bradykinin,eNOS,1,2,humoral,M-M,physiological,cardiovascular,B2 endotelial activa eNOS,,audited,
-Angiotensin II,Vasopressin,1,2,humoral,M-M,physiological,cardiovascular,estimula liberacion de ADH,,audited,
-Angiotensin II,Endothelin-1,1,2,humoral,M-M,physiological,cardiovascular,cross-talk; induce ET-1,,audited,
-Noradrenaline,Renin,1,1,wiring,M-M,physiological,cardiovascular,beta1 yuxtaglomerular -> renina,,audited,
-Adrenaline,Renin,1,2,humoral,M-M,physiological,cardiovascular,beta1 -> renina,,audited,
-ANP,Renin,-1,1,humoral,M-M,physiological,cardiovascular,suprime secrecion de renina,,audited,
-ANP,Aldosterone,-1,2,humoral,M-M,physiological,cardiovascular,suprime aldosterona,,audited,
-ANP,Vasopressin,-1,2,humoral,M-M,physiological,cardiovascular,contrarregula ADH,,audited,
-BNP,Renin,-1,2,humoral,M-M,physiological,cardiovascular,suprime renina,,audited,
-ROS,NF-kB,1,2,humoral,M-M,physiological,redox_inflamacion,redox activa NF-kB,,audited,
-NF-kB,COX-2,1,1,humoral,M-M,physiological,redox_inflamacion,induccion transcripcional,,audited,
-NF-kB,iNOS,1,1,humoral,M-M,physiological,redox_inflamacion,induccion transcripcional,,audited,
-COX-2,Prostaglandin E2,1,1,humoral,M-M,physiological,redox_inflamacion,sintesis de prostaglandinas (blanco AINE),,audited,
-5-LOX,Leukotriene B4,1,1,humoral,M-M,physiological,redox_inflamacion,sintesis de leucotrienos,,audited,
-water_excretion,extracellular_volume,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,excrecion reduce volumen,,audited,
-sodium_excretion,extracellular_volume,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,Na arrastra agua -> volumen,,audited,
-sodium_excretion,serum_sodium,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-chloride_excretion,serum_chloride,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-potassium_excretion,serum_potassium,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-water_excretion,plasma_osmolality,1,1,stock-flow,P-P,physiological,stockflow_aggregation,perdida de agua libre concentra,,audited,
-urate_excretion,serum_urate,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-urate_production,serum_urate,1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-energy_intake,adiposity,1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-energy_expenditure,adiposity,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-hepatic_glucose_production,glycemia,1,1,stock-flow,P-P,physiological,stockflow_aggregation,produccion hepatica eleva glucemia,,audited,
-peripheral_glucose_uptake,glycemia,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,captacion tisular baja glucemia,,audited,
-carbohydrate_digestion,glycemia,1,1,stock-flow,P-P,physiological,stockflow_aggregation,absorcion de glucosa dietaria (via alfa-glucosidasa),,audited,
-appetite,energy_intake,1,1,functional,P-P,physiological,stockflow_aggregation,el impulso de apetito produce la ingesta,,audited,
-bile_flow,lipid_digestion,1,1,functional,P-P,physiological,stockflow_aggregation,la bilis emulsifica -> habilita digestion lipidica,,audited,
-bone_formation,bone_mass,1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-bone_resorption,bone_mass,-1,1,stock-flow,P-P,physiological,stockflow_aggregation,,,audited,
-arterial_tone,blood_pressure,1,1,aggregation,P-P,physiological,stockflow_aggregation,resistencia periferica,,audited,
-venous_tone,blood_pressure,1,1,aggregation,P-P,physiological,stockflow_aggregation,retorno venoso -> GC,,audited,
-cardiac_chronotropy,blood_pressure,1,1,aggregation,P-P,physiological,stockflow_aggregation,GC = FC x VS,,audited,
-cardiac_inotropy,blood_pressure,1,1,aggregation,P-P,physiological,stockflow_aggregation,GC = FC x VS,,audited,
-extracellular_volume,blood_pressure,1,1,aggregation,P-P,physiological,stockflow_aggregation,precarga -> GC,,audited,
-antioxidant_capacity,oxidative_damage,-1,1,functional,P-P,physiological,redox_inflamacion,amortigua ROS,,audited,
-oxidative_damage,acute_inflammation,1,2,functional,P-P,physiological,redox_inflamacion,ROS activa NF-kB,,audited,
-acute_inflammation,oxidative_damage,1,2,functional,P-P,physiological,redox_inflamacion,estallido respiratorio genera ROS,,audited,
-oxidative_damage,hepatocellular_integrity,-1,1,functional,P-P,physiological,redox_inflamacion,el gigante del corpus,,audited,
-oxidative_damage,renal_integrity,-1,1,functional,P-P,physiological,redox_inflamacion,,,audited,
-oxidative_damage,gastric_mucosal_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-oxidative_damage,myocardial_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-oxidative_damage,neuronal_integrity,-1,1,functional,P-P,physiological,redox_inflamacion,,,audited,
-oxidative_damage,arterial_wall_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-oxidative_damage,matrix_deposition,1,2,functional,P-P,physiological,redox_inflamacion,estres oxidativo profibrotico (locus=organo),,audited,
-acute_inflammation,hepatocellular_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-acute_inflammation,gastric_mucosal_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-acute_inflammation,nociception,1,1,functional,P-P,physiological,redox_inflamacion,sensibilizacion inflamatoria,,audited,
-chronic_inflammation,matrix_deposition,1,1,functional,P-P,physiological,redox_inflamacion,inflamacion cronica profibrotica (locus=organo),,audited,
-chronic_inflammation,renal_integrity,-1,2,functional,P-P,physiological,redox_inflamacion,,,audited,
-chronic_inflammation,insulin_sensitivity,-1,2,functional,P-P,physiological,redox_inflamacion,metaflamacion (TNF),,audited,
-oxidative_damage,erythrocyte_integrity,-1,1,functional,P-P,physiological,hemato_neuro,hemolisis oxidativa,,audited,
-iron_status,erythropoiesis,1,1,functional,P-P,physiological,hemato_neuro,hierro como sustrato,,audited,
-erythropoiesis,iron_status,-1,2,functional,P-P,physiological,hemato_neuro,consume hierro,,audited,
-neuronal_integrity,nerve_conduction,1,1,functional,P-P,physiological,hemato_neuro,el dano altera conduccion,,audited,
-neuronal_integrity,cognition_memory,1,2,functional,P-P,physiological,hemato_neuro,dano neuronal -> deterioro cognitivo,,audited,
-cell_proliferation,tumor_burden,1,2,functional,P-P,physiological,tisular,proliferacion sostenida -> carga tumoral (endpoint),,audited,
-parasympathetic,Acetylcholine,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p51,proposed,
-alpha_sympathetic,Noradrenaline,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p51,proposed,
-beta_sympathetic,Adrenaline,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p51,proposed,
-parasympathetic,Serotonin,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p51,proposed,
-alpha_sympathetic,Dopamine,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p51,proposed,
-beta_sympathetic,TRH,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_145; hedayat_p51,proposed,
-alpha_sympathetic,CRH,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_85; hedayat_p55,proposed,
-alpha_sympathetic,ACTH,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_87; hedayat_p55,proposed,
-alpha_sympathetic,Cortisol,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p55,proposed,anatomico-revisar
-alpha_sympathetic,beta_sympathetic,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p55,proposed,
-alpha_sympathetic,TRH,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_145; hedayat_p56,proposed,
-alpha_sympathetic,Melatonin,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p76,proposed,
-parasympathetic,Melatonin,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_p76,proposed,
-parasympathetic,Cortisol,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_97,proposed,
-alpha_sympathetic,GH,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_174,proposed,
-alpha_sympathetic,Prolactin,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_179,proposed,
-parasympathetic,Glucagon,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_187,proposed,
-beta_sympathetic,Glucagon,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_187,proposed,
-beta_sympathetic,Insulin,1,3,wiring,M-M,endobiogenic,endobiogenic_tier1,tono autonomico -> eje,hedayat_189,proposed,
-CRH,GnRH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_11,proposed,
-ACTH,GnRH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_11,proposed,
-ACTH,FSH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_12,proposed,
-Cortisol,FSH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_12,proposed,
-ACTH,LH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_14,proposed,
-Cortisol,LH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_14,proposed,
-GnRH,TRH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-FSH,TRH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-FSH,TSH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-Estradiol,TSH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-LH,TSH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-Progesterone,TSH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_15,proposed,
-TRH,GHRH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-TSH,GHRH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-TSH,GH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-T4,GH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-ACTH,GH,1,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-Cortisol,GH,0,3,humoral,M-M,endobiogenic,endobiogenic_tier1,acoplamiento de eje (modulatorio),hedayat2_18,proposed,
-Cortisol,calm_alertness,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_100,proposed,
-Cortisol,focus,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_100,proposed,
-DHEA,creativity,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_110,proposed,
-DHEA,irritability,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_110,proposed,
-DHEA,resilience,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_110,proposed,
-DHEA,adaptation_to_stress,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_110,proposed,
-Aldosterone,central_adaptation_response,-1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_114,proposed,
-Angiotensin II,salt_craving,1,3,humoral,M-P,endobiogenic,endobiogenic_tier1,hormona -> proceso de terreno,hedayat_114,proposed,
-ACE,Angiotensin II,1,1,humoral,M-M,physiological,reconnect,convierte AngI->AngII (blanco IECA),,audited,isla ACE
-ACE,Bradykinin,-1,1,humoral,M-M,physiological,reconnect,degrada bradicinina (kininasa II),,audited,isla ACE
-5-alpha-reductase,DHT,1,1,humoral,M-M,physiological,reconnect,T->DHT (blanco saw palmetto),,audited,isla 5aR
-11b-HSD2,sodium_excretion,1,2,humoral,M-P,physiological,reconnect,inactiva cortisol local; regaliz la inhibe->retencion Na,,audited,isla 11bHSD2
-Xanthine oxidase,oxidative_damage,1,2,humoral,M-P,physiological,reconnect,XO genera ROS (§5.5b),,audited,conecta urato->redox
-serum_urate,acute_inflammation,1,2,functional,P-P,physiological,reconnect,cristales de urato -> gota/inflamacion,,audited,conecta urato->inflam
-intestinal_barrier_permeability,acute_inflammation,1,2,functional,P-P,physiological,reconnect,gut leaky -> inflamacion sistemica,,audited,isla GLP2/barrera
-thrombopoiesis,platelet_aggregation,1,2,functional,P-P,physiological,reconnect,mas plaquetas -> capacidad de agregacion,,audited,isla TPO
-chronic_inflammation,thrombopoiesis,1,2,functional,P-P,physiological,reconnect,trombocitosis reactiva,,audited,isla TPO
-fibrinolysis,coagulation,-1,1,functional,P-P,physiological,reconnect,fibrinolisis se opone al coagulo,,audited,isla tPA
-Aldosterone,chloride_excretion,-1,2,humoral,M-P,physiological,reconnect,Cl sigue al Na (reabsorcion),,audited,isla cloruro
-Acetylcholine,sweating,1,1,wiring,M-P,physiological,reconnect,sudomotor colinergico,,audited,orfano sweating
-sweating,body_temperature_setpoint,-1,1,functional,P-P,physiological,reconnect,enfriamiento evaporativo,,audited,orfano temp
-Prostaglandin E2,body_temperature_setpoint,1,1,humoral,M-P,physiological,reconnect,pirogeno (fiebre),,audited,orfano temp
-T3,body_temperature_setpoint,1,2,humoral,M-P,physiological,reconnect,termogenesis tiroidea,,audited,orfano temp
-Histamine,capillary_resistance,-1,1,humoral,M-P,physiological,reconnect,aumenta permeabilidad capilar,,audited,orfano capilar
-acute_inflammation,capillary_resistance,-1,1,functional,P-P,physiological,reconnect,inflamacion aumenta permeabilidad,,audited,orfano capilar
-ureagenesis,nitrogenous_waste_excretion,1,1,functional,P-P,physiological,reconnect,urea -> excrecion de N,,audited,orfano N
-glomerular_filtration,nitrogenous_waste_excretion,1,1,functional,P-P,physiological,reconnect,filtracion arrastra N,,audited,orfano N
-acid_base_status,serum_potassium,1,2,functional,P-P,physiological,reconnect,acidosis -> hiperkalemia (shift),,audited,orfano acido-base
-immune_effector_activity,microbial_load,-1,1,functional,M-P,physiological,reconnect,inmunidad reduce carga microbiana,,audited,endpoint microbiano
+source,target,sign,timescale,feedback,grade,channel_type,edge_kind,layer,block,mechanism,source_ref,status,note
+CRH,POMC,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+POMC,ACTH,1,both,False,1,humoral,M-M,physiological,corticotropic,proteolysis,,audited,constructed
+POMC,alpha-MSH,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+POMC,beta-endorphin,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+POMC,Lipotropins,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+ACTH,Cortisol,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+ACTH,DHEA,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+Cortisol,CRH,-1,both,True,1,humoral,M-M,physiological,corticotropic,long-loop feedback,,audited,constructed
+Cortisol,POMC,-1,both,True,1,humoral,M-M,physiological,corticotropic,pituitary,,audited,constructed
+Cortisol,ACTH,-1,both,True,1,humoral,M-M,physiological,corticotropic,inhibits release of stored ACTH (Boron),,audited,constructed
+Angiotensinogen,Angiotensin I,1,both,False,1,humoral,M-M,physiological,corticotropic,via renin (node),,audited,constructed
+Angiotensin I,Angiotensin II,1,both,False,1,humoral,M-M,physiological,corticotropic,via ACE (node),,audited,constructed
+Angiotensin II,Aldosterone,1,both,False,1,humoral,M-M,physiological,corticotropic,,,audited,constructed
+Aldosterone,Renin,-1,both,True,1,humoral,M-M,physiological,corticotropic,long-loop feedback,,audited,constructed
+Angiotensin II,Renin,-1,both,True,1,humoral,M-M,physiological,corticotropic,short-loop feedback,,audited,constructed
+ACTH,Aldosterone,1,both,False,1,humoral,M-M,physiological,corticotropic,"cross-loop, weak",,audited,constructed
+TRH,TSH,1,both,False,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+TSH,T4,1,both,False,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+T4,TSH,-1,both,True,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+T4,TRH,-1,both,True,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+T4,T3,1,both,False,1,humoral,M-M,physiological,thyrotropic,via D1/D2,,audited,constructed
+T4,rT3,1,both,False,1,humoral,M-M,physiological,thyrotropic,via D3,,audited,constructed
+T3,TSH,-1,both,True,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+T3,TRH,-1,both,True,1,humoral,M-M,physiological,thyrotropic,,,audited,constructed
+TSH,T3,1,both,False,1,humoral,M-M,physiological,thyrotropic,weak; direct thyroid input,,audited,constructed
+Cortisol,D2,-1,both,False,1,humoral,M-M,physiological,thyrotropic,corticotropic cross-link; suppresses active conversion,,audited,constructed
+Cortisol,D3,1,both,False,1,humoral,M-M,physiological,thyrotropic,corticotropic cross-link; euthyroid sick syndrome,,audited,constructed
+TSH,D2,1,both,False,1,humoral,M-M,physiological,thyrotropic,pituitary,,audited,constructed
+GHRH,GH,1,both,False,1,humoral,M-M,physiological,somatotropic,,,audited,constructed
+Somatostatin,GH,-1,both,False,1,humoral,M-M,physiological,somatotropic,,,audited,constructed
+Ghrelin,GH,1,both,False,1,humoral,M-M,physiological,somatotropic,,,audited,constructed
+GH,IGF-1,1,both,False,1,humoral,M-M,physiological,somatotropic,hepatic production,,audited,constructed
+IGF-1,GHRH,-1,both,True,1,humoral,M-M,physiological,somatotropic,long-loop feedback,,audited,constructed
+IGF-1,GH,-1,both,True,1,humoral,M-M,physiological,somatotropic,long-loop feedback,,audited,constructed
+IGF-1,Somatostatin,1,both,True,1,humoral,M-M,physiological,somatotropic,,,audited,constructed
+glycemia,Insulin,1,both,True,1,humoral,P-M,physiological,pancreas_metabolism,,,audited,constructed
+glycemia,Glucagon,-1,both,True,1,humoral,P-M,physiological,pancreas_metabolism,,,audited,constructed
+protein_load,Glucagon,1,both,False,1,humoral,P-M,physiological,pancreas_metabolism,,,audited,constructed
+protein_load,Insulin,1,both,False,1,humoral,P-M,physiological,pancreas_metabolism,,,audited,constructed
+GLP-1,Insulin,1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+GLP-1,Glucagon,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+GIP,Insulin,1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Somatostatin,Insulin,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,intra-islet paracrine,,audited,constructed
+Somatostatin,Glucagon,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,paracrine,,audited,constructed
+Insulin,Glucagon,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,beta -> alpha,,audited,constructed
+Insulin,Somatostatin,1,both,False,1,humoral,M-M,physiological,somatotropic,beta -> delta,,audited,constructed
+Insulin,Amylin,1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,co-secretion,,audited,constructed
+Amylin,Glucagon,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Ghrelin,Insulin,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Amylin,gi_motility,-1,both,False,2,humoral,M-P,physiological,digestive,crosses to P; P node does not exist,,audited,documented
+Dopamine,Prolactin,-1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+TRH,Prolactin,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+Prolactin,Dopamine,1,both,True,1,humoral,M-M,physiological,neuro_thermoregulation,short-loop feedback,,audited,constructed
+GnRH,LH,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+GnRH,FSH,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+LH,Testosterone,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,Leydig cells; in women LH -> androstenedione -> E2 (theca),,audited,constructed
+LH,Progesterone,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,corpus luteum,,audited,constructed
+FSH,Estradiol,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,granulosa aromatization,,audited,constructed
+FSH,Inhibin,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+FSH,Activin,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,,,audited,constructed
+Testosterone,GnRH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Testosterone,LH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Estradiol,GnRH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Estradiol,LH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Estradiol,FSH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Progesterone,GnRH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Progesterone,LH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,long-loop feedback,,audited,constructed
+Inhibin,FSH,-1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,FSH-selective,,audited,constructed
+Activin,FSH,1,both,True,1,humoral,M-M,physiological,gonadotropic_reproductive,FSH-selective,,audited,constructed
+Testosterone,DHT,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,via 5α-reductase,,audited,constructed
+Testosterone,Estradiol,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,via aromatase,,audited,constructed
+Insulin,Aromatase,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,pancreatic and adipose cross-link; PCOS,,audited,constructed
+Noradrenaline,CRH,1,both,False,1,humoral,M-M,physiological,corticotropic,locus coeruleus,,audited,constructed
+Adrenaline,Glucagon,1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Adrenaline,Insulin,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Noradrenaline,Glucagon,1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Noradrenaline,Insulin,-1,both,False,1,humoral,M-M,physiological,pancreas_metabolism,,,audited,constructed
+Acetylcholine,acute_inflammation,-1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,cholinergic anti-inflammatory pathway; immune module not modeled,,audited,documented
+Prolactin,GnRH,-1,both,False,2,humoral,M-M,physiological,gonadotropic_reproductive,hyperprolactinemia inhibits GnRH pulsatility,,audited,"documented, constructible"
+Prolactin,LH,-1,both,False,2,humoral,M-M,physiological,gonadotropic_reproductive,direct pituitary,,audited,"documented, constructible"
+Prolactin,Cortisol,1,both,False,3,humoral,M-M,physiological,corticotropic,weak; to audit,,audited,"documented, pending"
+Prolactin,immune_effector_activity,1,both,False,3,humoral,M-P,physiological,inflammation_redox_tissue,T-reg/lymphocytes; immune modulation,,audited,"documented, pending"
+Angiotensin II,arterial_tone,1,both,False,1,humoral,M-P,physiological,cardiovascular,direct vasoconstriction (AT1),,audited,
+Angiotensin II,myocardial_integrity,-1,both,False,3,humoral,M-P,physiological,cardiovascular,chronic remodeling/hypertrophy,,audited,
+Aldosterone,matrix_deposition,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,myocardial fibrosis (locus = myocardium),,audited,
+Noradrenaline,arterial_tone,1,both,False,1,wiring,M-P,physiological,cardiovascular,alpha1 vasoconstriction,,audited,
+Noradrenaline,cardiac_chronotropy,1,both,False,1,wiring,M-P,physiological,cardiovascular,beta1 chronotropy,,audited,
+Noradrenaline,cardiac_inotropy,1,both,False,1,wiring,M-P,physiological,cardiovascular,beta1 inotropy,,audited,
+Noradrenaline,venous_tone,1,both,False,2,wiring,M-P,physiological,cardiovascular,alpha venoconstriction,,audited,
+Adrenaline,cardiac_chronotropy,1,both,False,1,humoral,M-P,physiological,cardiovascular,beta1 (adrenal medulla),,audited,
+Adrenaline,cardiac_inotropy,1,both,False,1,humoral,M-P,physiological,cardiovascular,beta1 (adrenal medulla),,audited,
+Adrenaline,arterial_tone,0,both,False,2,humoral,M-P,physiological,cardiovascular,alpha1 vasoconstriction vs beta2 vasodilation depending on vascular bed,,audited,
+Acetylcholine,cardiac_chronotropy,-1,both,False,1,wiring,M-P,physiological,cardiovascular,vagal M2 (bradycardia),,audited,
+Acetylcholine,cardiac_conduction,-1,both,False,1,wiring,M-P,physiological,cardiovascular,slows AV conduction,,audited,
+Acetylcholine,cardiac_inotropy,-1,both,False,2,wiring,M-P,physiological,cardiovascular,atrial M2,,audited,
+Nitric oxide,arterial_tone,-1,both,False,1,humoral,M-P,physiological,cardiovascular,vasodilation (cGMP),,audited,
+Endothelin-1,arterial_tone,1,both,False,1,humoral,M-P,physiological,cardiovascular,vasoconstriction (ETA),,audited,
+Vasopressin,arterial_tone,1,both,False,2,humoral,M-P,physiological,cardiovascular,V1 vasoconstriction,,audited,
+ANP,arterial_tone,-1,both,False,2,humoral,M-P,physiological,cardiovascular,vasodilation,,audited,
+BNP,arterial_tone,-1,both,False,2,humoral,M-P,physiological,cardiovascular,vasodilation,,audited,
+Bradykinin,arterial_tone,-1,both,False,2,humoral,M-P,physiological,cardiovascular,vasodilation via NO/prostacyclin,,audited,
+Cortisol,arterial_tone,1,both,False,2,humoral,M-P,physiological,cardiovascular,permissive on catecholamines; mineralocorticoid effect,,audited,
+T3,cardiac_chronotropy,1,both,False,1,humoral,M-P,physiological,cardiovascular,thyroid tachycardia,,audited,
+T3,cardiac_inotropy,1,both,False,1,humoral,M-P,physiological,cardiovascular,thyroid inotropy,,audited,
+T3,arterial_tone,-1,both,False,2,humoral,M-P,physiological,cardiovascular,lowers peripheral resistance,,audited,
+Angiotensin II,glomerular_filtration,0,both,False,2,humoral,M-P,physiological,renal,efferent constriction (preserves GFR) vs fall in renal blood flow,,audited,
+Noradrenaline,glomerular_filtration,-1,both,False,2,wiring,M-P,physiological,renal,sympathetic renal vasoconstriction,,audited,
+ANP,glomerular_filtration,1,both,False,2,humoral,M-P,physiological,renal,afferent dilation + efferent constriction,,audited,
+Nitric oxide,glomerular_filtration,1,both,False,2,humoral,M-P,physiological,renal,afferent vasodilation,,audited,
+Endothelin-1,glomerular_filtration,-1,both,False,2,humoral,M-P,physiological,renal,renal vasoconstriction,,audited,
+Angiotensin II,sodium_excretion,-1,both,False,1,humoral,M-P,physiological,renal,proximal Na+ reabsorption,,audited,
+Aldosterone,sodium_excretion,-1,both,False,1,humoral,M-P,physiological,renal,distal Na+ reabsorption (ENaC),,audited,
+Cortisol,sodium_excretion,-1,both,False,2,humoral,M-P,physiological,renal,mineralocorticoid effect (modulated by 11b-HSD2),,audited,
+Aldosterone,potassium_excretion,1,both,False,1,humoral,M-P,physiological,renal,distal K+ secretion,,audited,
+ANP,sodium_excretion,1,both,False,1,humoral,M-P,physiological,renal,natriuresis,,audited,
+BNP,sodium_excretion,1,both,False,2,humoral,M-P,physiological,renal,natriuresis,,audited,
+Vasopressin,water_excretion,-1,both,False,1,humoral,M-P,physiological,renal,V2 antidiuresis (aquaporin-2),,audited,
+Aldosterone,urinary_pH,-1,both,False,2,humoral,M-P,physiological,renal,distal H+ secretion (acidifies urine),,audited,
+Angiotensin II,glomerular_barrier,-1,both,False,2,humoral,M-P,physiological,renal,glomerular hypertension -> proteinuria,,audited,
+Angiotensin II,renal_integrity,-1,both,False,2,humoral,M-P,physiological,renal,hyperfiltration/remodeling damage,,audited,
+Aldosterone,renal_integrity,-1,both,False,3,humoral,M-P,physiological,renal,renal fibrosis/sclerosis,,audited,
+Nitric oxide,renal_integrity,1,both,False,3,humoral,M-P,physiological,renal,protective perfusion (weak),,audited,
+Nitric oxide,ureteral_tone,-1,both,False,3,humoral,M-P,physiological,renal,ureteral smooth-muscle relaxation,,audited,
+Insulin,peripheral_glucose_uptake,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,GLUT4 uptake,,audited,
+Insulin,hepatic_glucose_production,-1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,suppresses hepatic output,,audited,
+Glucagon,hepatic_glucose_production,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,glycogenolysis/gluconeogenesis,,audited,
+Cortisol,hepatic_glucose_production,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,gluconeogenesis,,audited,
+Adrenaline,hepatic_glucose_production,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,glycogenolysis,,audited,
+GH,hepatic_glucose_production,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,diabetogenic effect,,audited,
+T3,hepatic_glucose_production,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,higher glucose turnover,,audited,
+Cortisol,peripheral_glucose_uptake,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,peripheral resistance,,audited,
+Cortisol,insulin_sensitivity,-1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,induces resistance,,audited,
+GH,insulin_sensitivity,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,resistance,,audited,
+Adiponectin,insulin_sensitivity,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,improves sensitivity,,audited,
+Leptin,insulin_sensitivity,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,improves sensitivity (central),,audited,
+Insulin,plasma_lipids,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,clearance/storage (LPL),,audited,
+Cortisol,plasma_lipids,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,lipolysis/dyslipidemia,,audited,
+T3,plasma_lipids,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,increases LDL clearance,,audited,
+HMG-CoA reductase,plasma_lipids,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,cholesterol synthesis,,audited,
+Adiponectin,plasma_lipids,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,improves lipid profile,,audited,
+Insulin,hepatic_lipid_content,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,de novo lipogenesis,,audited,
+Adiponectin,hepatic_lipid_content,-1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,hepatic fatty-acid oxidation,,audited,
+Leptin,energy_expenditure,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,thermogenesis,,audited,
+T3,energy_expenditure,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,BMR/thermogenesis,,audited,
+Adrenaline,energy_expenditure,1,both,False,2,humoral,M-P,physiological,pancreas_metabolism,beta3 thermogenesis,,audited,
+Xanthine oxidase,urate_production,1,both,False,1,humoral,M-P,physiological,pancreas_metabolism,purine oxidation,,audited,
+Acetylcholine,bronchial_tone,1,both,False,1,wiring,M-P,physiological,respiratory,M3 bronchoconstriction (vagal),,audited,
+Adrenaline,bronchial_tone,-1,both,False,1,humoral,M-P,physiological,respiratory,beta2 bronchodilation,,audited,
+Histamine,bronchial_tone,1,both,False,1,humoral,M-P,physiological,respiratory,H1 bronchoconstriction,,audited,
+Nitric oxide,bronchial_tone,-1,both,False,2,humoral,M-P,physiological,respiratory,NANC relaxation,,audited,
+Acetylcholine,mucociliary_clearance,1,both,False,3,wiring,M-P,physiological,respiratory,cholinergic mucus secretion,,audited,
+Bradykinin,cough_reflex,1,both,False,2,humoral,M-P,physiological,respiratory,sensitizes cough afferents,,audited,
+Secretin,bile_flow,1,both,False,2,humoral,M-P,physiological,hepatobiliary,ductal choleresis (bicarbonate),,audited,
+CCK,gallbladder_emptying,1,both,False,1,humoral,M-P,physiological,hepatobiliary,gallbladder contraction,,audited,
+Acetylcholine,gallbladder_emptying,1,both,False,2,wiring,M-P,physiological,hepatobiliary,vagal stimulation,,audited,
+CCK,biliary_tone,-1,both,False,2,humoral,M-P,physiological,hepatobiliary,relaxes sphincter of Oddi,,audited,
+Nitric oxide,biliary_tone,-1,both,False,3,humoral,M-P,physiological,hepatobiliary,biliary smooth-muscle relaxation,,audited,
+Insulin,hepatic_synthesis,1,both,False,2,humoral,M-P,physiological,hepatobiliary,protein synthesis,,audited,
+Cortisol,hepatic_synthesis,1,both,False,3,humoral,M-P,physiological,hepatobiliary,hepatic synthesis (acute-phase/enzymatic),,audited,
+Cortisol,biotransformation,1,both,False,2,humoral,M-P,physiological,hepatobiliary,induces CYP,,audited,
+T3,biotransformation,1,both,False,3,humoral,M-P,physiological,hepatobiliary,induces biotransformation enzymes,,audited,
+Glucagon,ureagenesis,1,both,False,2,humoral,M-P,physiological,hepatobiliary,protein catabolism -> urea,,audited,
+Cortisol,ureagenesis,1,both,False,3,humoral,M-P,physiological,hepatobiliary,protein catabolism,,audited,
+Insulin,ureagenesis,-1,both,False,3,humoral,M-P,physiological,hepatobiliary,anabolic effect,,audited,
+Acetylcholine,gastric_secretion,1,both,False,1,wiring,M-P,physiological,digestive,vagal M3,,audited,
+Histamine,gastric_secretion,1,both,False,1,humoral,M-P,physiological,digestive,H2 (ECL/parietal),,audited,
+Gastrin,gastric_secretion,1,both,False,1,humoral,M-P,physiological,digestive,parietal cell stimulation,,audited,
+Somatostatin,gastric_secretion,-1,both,False,1,humoral,M-P,physiological,digestive,inhibits acid secretion,,audited,
+Secretin,gastric_secretion,-1,both,False,2,humoral,M-P,physiological,digestive,inhibits acid secretion,,audited,
+Prostaglandin E2,gastric_secretion,-1,both,False,2,humoral,M-P,physiological,digestive,inhibits acid secretion (EP3),,audited,
+Prostaglandin E2,gastric_mucosal_integrity,1,both,False,1,humoral,M-P,physiological,digestive,cytoprotection (mucus/bicarbonate/blood flow),,audited,
+Nitric oxide,gastric_mucosal_integrity,1,both,False,2,humoral,M-P,physiological,digestive,mucosal blood flow/cytoprotection,,audited,
+Acetylcholine,gi_motility,1,both,False,1,wiring,M-P,physiological,digestive,prokinetic M3,,audited,
+Motilin,gi_motility,1,both,False,1,humoral,M-P,physiological,digestive,migrating motor complex,,audited,
+Serotonin,gi_motility,1,both,False,2,humoral,M-P,physiological,digestive,5-HT prokinetic,,audited,
+Dopamine,gi_motility,-1,both,False,2,humoral,M-P,physiological,digestive,D2 receptor inhibits,,audited,
+Nitric oxide,gi_motility,-1,both,False,2,humoral,M-P,physiological,digestive,NANC relaxation (receptive),,audited,
+Secretin,pancreatic_exocrine_secretion,1,both,False,1,humoral,M-P,physiological,digestive,ductal bicarbonate,,audited,
+CCK,pancreatic_exocrine_secretion,1,both,False,1,humoral,M-P,physiological,digestive,pancreatic enzymes,,audited,
+Acetylcholine,pancreatic_exocrine_secretion,1,both,False,2,wiring,M-P,physiological,digestive,vagal,,audited,
+Leptin,appetite,-1,both,False,1,humoral,M-P,physiological,digestive,anorexigenic,,audited,
+Ghrelin,appetite,1,both,False,1,humoral,M-P,physiological,digestive,orexigenic,,audited,
+CCK,appetite,-1,both,False,2,humoral,M-P,physiological,digestive,satiety,,audited,
+PYY,appetite,-1,both,False,2,humoral,M-P,physiological,digestive,satiety,,audited,
+GLP-1,appetite,-1,both,False,2,humoral,M-P,physiological,digestive,satiety,,audited,
+Insulin,appetite,-1,both,False,3,humoral,M-P,physiological,digestive,central satiety,,audited,
+alpha-glucosidase,carbohydrate_digestion,1,both,False,1,humoral,M-P,physiological,digestive,disaccharide hydrolysis (acarbose target),,audited,
+alpha-amylase,carbohydrate_digestion,1,both,False,1,humoral,M-P,physiological,digestive,starch hydrolysis,,audited,
+Lipase,lipid_digestion,1,both,False,1,humoral,M-P,physiological,digestive,triglyceride hydrolysis (orlistat target),,audited,
+GLP-2,intestinal_barrier_permeability,-1,both,False,2,humoral,M-P,physiological,digestive,intestinal trophism (reduces permeability),,audited,
+Acetylcholine,salivation,1,both,False,1,wiring,M-P,physiological,digestive,parasympathetic M3,,audited,
+Noradrenaline,salivation,1,both,False,2,wiring,M-P,physiological,digestive,sympathetic (viscous saliva),,audited,
+Nrf2,antioxidant_capacity,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,antioxidant program (ARE),,audited,
+ROS,oxidative_damage,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,reactive species damage lipids/proteins,,audited,
+NF-kB,acute_inflammation,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,master pro-inflammatory transcription factor,,audited,
+NF-kB,chronic_inflammation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,sustained inflammation,,audited,
+Cortisol,acute_inflammation,-1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,inhibits NF-kB / induces IL-10,,audited,
+Histamine,acute_inflammation,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,vascular permeability/mast cell,,audited,
+Prostaglandin E2,acute_inflammation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,vasodilation/pain,,audited,
+Leukotriene B4,acute_inflammation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,chemotaxis,,audited,
+Bradykinin,acute_inflammation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,permeability/pain,,audited,
+Cortisol,immune_effector_activity,-1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,immunosuppression,,audited,
+Cortisol,adaptive_immune_activity,-1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,immunosuppression,,audited,
+Histamine,allergic_response,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,H1,,audited,
+Leukotriene B4,allergic_response,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,cysteinyl leukotrienes,,audited,
+EPO,erythropoiesis,1,both,False,1,humoral,M-P,physiological,hematological,stimulates erythroid progenitors,,audited,
+Testosterone,erythropoiesis,1,both,False,2,humoral,M-P,physiological,hematological,androgens stimulate erythropoiesis,,audited,
+TPO,thrombopoiesis,1,both,False,1,humoral,M-P,physiological,hematological,stimulates megakaryocytes,,audited,
+Thrombin,coagulation,1,both,False,1,humoral,M-P,physiological,hematological,fibrinogen -> fibrin,,audited,
+Estradiol,coagulation,1,both,False,2,humoral,M-P,physiological,hematological,procoagulant state,,audited,
+Thrombin,platelet_aggregation,1,both,False,1,humoral,M-P,physiological,hematological,activates platelets (PAR),,audited,
+Thromboxane,platelet_aggregation,1,both,False,1,humoral,M-P,physiological,hematological,pro-aggregant (TP),,audited,
+Prostacyclin,platelet_aggregation,-1,both,False,1,humoral,M-P,physiological,hematological,anti-aggregant (IP),,audited,
+Nitric oxide,platelet_aggregation,-1,both,False,2,humoral,M-P,physiological,hematological,anti-aggregant (cGMP),,audited,
+Serotonin,platelet_aggregation,1,both,False,2,humoral,M-P,physiological,hematological,amplifies aggregation,,audited,
+tPA,fibrinolysis,1,both,False,1,humoral,M-P,physiological,hematological,plasminogen -> plasmin,,audited,
+Hepcidin,iron_status,-1,both,False,1,humoral,M-P,physiological,hematological,blocks ferroportin (lowers iron),,audited,
+beta-endorphin,nociception,-1,both,False,1,humoral,M-P,physiological,neuro_thermoregulation,opioid analgesia,,audited,
+Prostaglandin E2,nociception,1,both,False,1,humoral,M-P,physiological,neuro_thermoregulation,sensitizes nociceptors,,audited,
+Bradykinin,nociception,1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,activates nociceptors,,audited,
+GABA,nociception,-1,both,False,2,wiring,M-P,physiological,neuro_thermoregulation,spinal inhibition,,audited,
+Serotonin,nociception,-1,both,False,3,humoral,M-P,physiological,neuro_thermoregulation,descending modulation,,audited,
+Melatonin,sleep,1,both,False,1,humoral,M-P,physiological,neuro_thermoregulation,promotes sleep,,audited,
+GABA,sleep,1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,hypnotic (GABA-A),,audited,
+Histamine,sleep,-1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,wakefulness (antihistamines sedate),,audited,
+Cortisol,sleep,-1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,alertness,,audited,
+Serotonin,affect,1,both,False,1,humoral,M-P,physiological,neuro_thermoregulation,mood,,audited,
+Dopamine,affect,1,both,False,2,wiring,M-P,physiological,neuro_thermoregulation,reward,,audited,
+Noradrenaline,affect,1,both,False,2,wiring,M-P,physiological,neuro_thermoregulation,mood/arousal,,audited,
+GABA,anxiety,-1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,anxiolytic,,audited,
+Serotonin,anxiety,-1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,anxiolytic,,audited,
+Noradrenaline,anxiety,1,both,False,2,wiring,M-P,physiological,neuro_thermoregulation,arousal,,audited,
+Cortisol,anxiety,1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,stress,,audited,
+GABA,seizure_threshold,1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,raises threshold (anticonvulsant),,audited,
+Glutamate,seizure_threshold,-1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,"excitatory, lowers threshold",,audited,
+Glutamate,neuronal_integrity,-1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,excitotoxicity,,audited,
+BDNF,neuronal_integrity,1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,neurotrophic,,audited,
+Acetylcholine,cognition_memory,1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,cholinergic (anti-Alzheimer),,audited,
+BDNF,cognition_memory,1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,synaptic plasticity,,audited,
+Cortisol,cognition_memory,-1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,chronic stress,,audited,
+Dopamine,locomotor_activity,1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,nigrostriatal,,audited,
+PTH,bone_resorption,1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,mobilizes calcium (osteoclasts),,audited,
+Calcitonin,bone_resorption,-1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,inhibits osteoclasts,,audited,
+Cortisol,bone_resorption,1,both,False,2,humoral,M-P,physiological,mineral_musculoskeletal,glucocorticoid-induced osteoporosis,,audited,
+Estradiol,bone_resorption,-1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,inhibits resorption,,audited,
+T3,bone_resorption,1,both,False,3,humoral,M-P,physiological,mineral_musculoskeletal,accelerated bone turnover,,audited,
+Calcitriol,bone_formation,1,both,False,2,humoral,M-P,physiological,mineral_musculoskeletal,mineralization (Ca absorption),,audited,
+Estradiol,bone_formation,1,both,False,2,humoral,M-P,physiological,mineral_musculoskeletal,protects bone,,audited,
+Testosterone,bone_formation,1,both,False,2,humoral,M-P,physiological,mineral_musculoskeletal,bone anabolic,,audited,
+IGF-1,bone_formation,1,both,False,2,humoral,M-P,physiological,mineral_musculoskeletal,anabolic,,audited,
+Acetylcholine,skeletal_muscle_tone,1,both,False,1,wiring,M-P,physiological,mineral_musculoskeletal,motor end plate (NMJ),,audited,
+GABA,skeletal_muscle_tone,-1,both,False,2,wiring,M-P,physiological,mineral_musculoskeletal,central relaxant (spinal),,audited,
+FSH,spermatogenesis,1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,Sertoli cells,,audited,
+Testosterone,spermatogenesis,1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,intratesticular androgen,,audited,
+Estradiol,spermatogenesis,-1,both,False,3,humoral,M-P,physiological,gonadotropic_reproductive,excess suppresses the axis,,audited,
+Oxytocin,uterine_tone,1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,uterine contraction,,audited,
+Prostaglandin E2,uterine_tone,1,both,False,2,humoral,M-P,physiological,gonadotropic_reproductive,contraction (dysmenorrhea),,audited,
+Estradiol,uterine_tone,1,both,False,2,humoral,M-P,physiological,gonadotropic_reproductive,excitability/oxytocin receptors,,audited,
+Progesterone,uterine_tone,-1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,uterine quiescence,,audited,
+Nitric oxide,uterine_tone,-1,both,False,2,humoral,M-P,physiological,gonadotropic_reproductive,tocolytic,,audited,
+Prolactin,lactation,1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,milk synthesis,,audited,
+Oxytocin,lactation,1,both,False,1,humoral,M-P,physiological,gonadotropic_reproductive,milk ejection,,audited,
+TGF-beta,tissue_repair,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,healing/granulation,,audited,
+IGF-1,tissue_repair,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,tissue anabolic,,audited,
+TGF-beta,matrix_deposition,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,master pro-fibrotic factor,,audited,
+Cortisol,matrix_deposition,-1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,inhibits collagen synthesis,,audited,
+IGF-1,cell_proliferation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,mitogen,,audited,
+Estradiol,cell_proliferation,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,hormone-dependent proliferation,,audited,
+eNOS,Nitric oxide,1,both,False,1,humoral,M-M,physiological,cardiovascular,NO production,,audited,
+Acetylcholine,eNOS,1,both,False,1,wiring,M-M,physiological,cardiovascular,endothelial M3 activates eNOS,,audited,
+Bradykinin,eNOS,1,both,False,2,humoral,M-M,physiological,cardiovascular,endothelial B2 activates eNOS,,audited,
+Angiotensin II,Vasopressin,1,both,False,2,humoral,M-M,physiological,cardiovascular,stimulates ADH release,,audited,
+Angiotensin II,Endothelin-1,1,both,False,2,humoral,M-M,physiological,cardiovascular,cross-talk; induces ET-1,,audited,
+Noradrenaline,Renin,1,both,False,1,wiring,M-M,physiological,corticotropic,juxtaglomerular beta1 -> renin,,audited,
+Adrenaline,Renin,1,both,False,2,humoral,M-M,physiological,corticotropic,beta1 -> renin,,audited,
+ANP,Renin,-1,both,False,1,humoral,M-M,physiological,corticotropic,suppresses renin secretion,,audited,
+ANP,Aldosterone,-1,both,False,2,humoral,M-M,physiological,corticotropic,suppresses aldosterone,,audited,
+ANP,Vasopressin,-1,both,False,2,humoral,M-M,physiological,cardiovascular,counter-regulates ADH,,audited,
+BNP,Renin,-1,both,False,2,humoral,M-M,physiological,corticotropic,suppresses renin,,audited,
+ROS,NF-kB,1,both,False,2,humoral,M-M,physiological,inflammation_redox_tissue,redox activates NF-kB,,audited,
+NF-kB,COX-2,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,transcriptional induction,,audited,
+NF-kB,iNOS,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,transcriptional induction,,audited,
+COX-2,Prostaglandin E2,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,prostaglandin synthesis (NSAID target),,audited,
+5-LOX,Leukotriene B4,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,leukotriene synthesis,,audited,
+water_excretion,extracellular_volume,-1,both,False,1,stock-flow,P-P,physiological,renal,excretion reduces volume,,audited,
+sodium_excretion,extracellular_volume,-1,both,False,1,stock-flow,P-P,physiological,renal,Na draws water -> volume,,audited,
+sodium_excretion,serum_sodium,-1,both,False,1,stock-flow,P-P,physiological,renal,,,audited,
+chloride_excretion,serum_chloride,-1,both,False,1,stock-flow,P-P,physiological,renal,,,audited,
+potassium_excretion,serum_potassium,-1,both,False,1,stock-flow,P-P,physiological,renal,,,audited,
+water_excretion,plasma_osmolality,1,both,False,1,stock-flow,P-P,physiological,renal,free-water loss concentrates,,audited,
+urate_excretion,serum_urate,-1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,,,audited,
+urate_production,serum_urate,1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,,,audited,
+energy_intake,adiposity,1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,,,audited,
+energy_expenditure,adiposity,-1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,,,audited,
+hepatic_glucose_production,glycemia,1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,hepatic output raises glycemia,,audited,
+peripheral_glucose_uptake,glycemia,-1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,tissue uptake lowers glycemia,,audited,
+carbohydrate_digestion,glycemia,1,both,False,1,stock-flow,P-P,physiological,pancreas_metabolism,dietary glucose absorption (via alpha-glucosidase),,audited,
+appetite,energy_intake,1,both,False,1,functional,P-P,physiological,pancreas_metabolism,appetite drive produces intake,,audited,
+bile_flow,lipid_digestion,1,both,False,1,functional,P-P,physiological,digestive,bile emulsifies -> enables lipid digestion,,audited,
+bone_formation,bone_mass,1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,,,audited,
+bone_resorption,bone_mass,-1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,,,audited,
+arterial_tone,blood_pressure,1,both,False,1,aggregation,P-P,physiological,cardiovascular,peripheral resistance,,audited,
+venous_tone,blood_pressure,1,both,False,1,aggregation,P-P,physiological,cardiovascular,venous return -> CO,,audited,
+cardiac_chronotropy,blood_pressure,1,both,False,1,aggregation,P-P,physiological,cardiovascular,CO = HR x SV,,audited,
+cardiac_inotropy,blood_pressure,1,both,False,1,aggregation,P-P,physiological,cardiovascular,CO = HR x SV,,audited,
+extracellular_volume,blood_pressure,1,both,False,1,aggregation,P-P,physiological,cardiovascular,preload -> CO,,audited,
+antioxidant_capacity,oxidative_damage,-1,both,False,1,functional,P-P,physiological,inflammation_redox_tissue,buffers ROS,,audited,
+oxidative_damage,acute_inflammation,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,ROS activate NF-kB,,audited,
+acute_inflammation,oxidative_damage,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,respiratory burst generates ROS,,audited,
+oxidative_damage,hepatocellular_integrity,-1,both,False,1,functional,P-P,physiological,hepatobiliary,most frequent relation in the review corpus,,audited,
+oxidative_damage,renal_integrity,-1,both,False,1,functional,P-P,physiological,renal,,,audited,
+oxidative_damage,gastric_mucosal_integrity,-1,both,False,2,functional,P-P,physiological,digestive,,,audited,
+oxidative_damage,myocardial_integrity,-1,both,False,2,functional,P-P,physiological,cardiovascular,,,audited,
+oxidative_damage,neuronal_integrity,-1,both,False,1,functional,P-P,physiological,neuro_thermoregulation,,,audited,
+oxidative_damage,arterial_wall_integrity,-1,both,False,2,functional,P-P,physiological,cardiovascular,,,audited,
+oxidative_damage,matrix_deposition,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,pro-fibrotic oxidative stress (locus = organ),,audited,
+acute_inflammation,hepatocellular_integrity,-1,both,False,2,functional,P-P,physiological,hepatobiliary,,,audited,
+acute_inflammation,gastric_mucosal_integrity,-1,both,False,2,functional,P-P,physiological,digestive,,,audited,
+acute_inflammation,nociception,1,both,False,1,functional,P-P,physiological,neuro_thermoregulation,inflammatory sensitization,,audited,
+chronic_inflammation,matrix_deposition,1,both,False,1,functional,P-P,physiological,inflammation_redox_tissue,pro-fibrotic chronic inflammation (locus = organ),,audited,
+chronic_inflammation,renal_integrity,-1,both,False,2,functional,P-P,physiological,renal,,,audited,
+chronic_inflammation,insulin_sensitivity,-1,both,False,2,functional,P-P,physiological,pancreas_metabolism,metaflammation (TNF),,audited,
+oxidative_damage,erythrocyte_integrity,-1,both,False,1,functional,P-P,physiological,hematological,oxidative hemolysis,,audited,
+iron_status,erythropoiesis,1,both,False,1,functional,P-P,physiological,hematological,iron as substrate,,audited,
+erythropoiesis,iron_status,-1,both,False,2,functional,P-P,physiological,hematological,consumes iron,,audited,
+neuronal_integrity,nerve_conduction,1,both,False,1,functional,P-P,physiological,neuro_thermoregulation,damage impairs conduction,,audited,
+neuronal_integrity,cognition_memory,1,both,False,2,functional,P-P,physiological,neuro_thermoregulation,neuronal damage -> cognitive decline,,audited,
+cell_proliferation,tumor_burden,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,sustained proliferation -> tumor burden (endpoint),,audited,
+parasympathetic,Acetylcholine,1,both,False,3,wiring,M-M,endobiogenic,autonomic,autonomic tone -> axis,hedayat_p51,proposed,
+alpha_sympathetic,Noradrenaline,1,both,False,3,wiring,M-M,endobiogenic,autonomic,autonomic tone -> axis,hedayat_p51,proposed,
+beta_sympathetic,Adrenaline,1,both,False,3,wiring,M-M,endobiogenic,autonomic,autonomic tone -> axis,hedayat_p51,proposed,
+parasympathetic,Serotonin,1,both,False,3,wiring,M-M,endobiogenic,neuro_thermoregulation,autonomic tone -> axis,hedayat_p51,proposed,
+alpha_sympathetic,Dopamine,1,both,False,3,wiring,M-M,endobiogenic,neuro_thermoregulation,autonomic tone -> axis,hedayat_p51,proposed,
+beta_sympathetic,TRH,1,both,False,3,wiring,M-M,endobiogenic,thyrotropic,autonomic tone -> axis,hedayat_145; hedayat_p51,proposed,
+alpha_sympathetic,CRH,1,both,False,3,wiring,M-M,endobiogenic,corticotropic,autonomic tone -> axis,hedayat_85; hedayat_p55,proposed,
+alpha_sympathetic,ACTH,1,both,False,3,wiring,M-M,endobiogenic,corticotropic,autonomic tone -> axis,hedayat_87; hedayat_p55,proposed,
+alpha_sympathetic,Cortisol,1,both,False,3,wiring,M-M,endobiogenic,corticotropic,autonomic tone -> axis,hedayat_p55,proposed,"anatomical, to review"
+alpha_sympathetic,beta_sympathetic,1,both,False,3,wiring,M-M,endobiogenic,autonomic,autonomic tone -> axis,hedayat_p55,proposed,
+alpha_sympathetic,TRH,1,both,False,3,wiring,M-M,endobiogenic,thyrotropic,autonomic tone -> axis,hedayat_145; hedayat_p56,proposed,
+alpha_sympathetic,Melatonin,1,both,False,3,wiring,M-M,endobiogenic,neuro_thermoregulation,autonomic tone -> axis,hedayat_p76,proposed,
+parasympathetic,Melatonin,1,both,False,3,wiring,M-M,endobiogenic,neuro_thermoregulation,autonomic tone -> axis,hedayat_p76,proposed,
+parasympathetic,Cortisol,1,both,False,3,wiring,M-M,endobiogenic,corticotropic,autonomic tone -> axis,hedayat_97,proposed,
+alpha_sympathetic,GH,1,both,False,3,wiring,M-M,endobiogenic,somatotropic,autonomic tone -> axis,hedayat_174,proposed,
+alpha_sympathetic,Prolactin,1,both,False,3,wiring,M-M,endobiogenic,gonadotropic_reproductive,autonomic tone -> axis,hedayat_179,proposed,
+parasympathetic,Glucagon,1,both,False,3,wiring,M-M,endobiogenic,pancreas_metabolism,autonomic tone -> axis,hedayat_187,proposed,
+beta_sympathetic,Glucagon,1,both,False,3,wiring,M-M,endobiogenic,pancreas_metabolism,autonomic tone -> axis,hedayat_187,proposed,
+beta_sympathetic,Insulin,1,both,False,3,wiring,M-M,endobiogenic,pancreas_metabolism,autonomic tone -> axis,hedayat_189,proposed,
+CRH,GnRH,1,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_11,proposed,
+ACTH,GnRH,0,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_11,proposed,
+ACTH,FSH,1,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_12,proposed,
+Cortisol,FSH,0,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_12,proposed,
+ACTH,LH,0,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_14,proposed,
+Cortisol,LH,0,both,False,3,humoral,M-M,endobiogenic,gonadotropic_reproductive,axis coupling (modulatory),hedayat2_14,proposed,
+GnRH,TRH,1,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+FSH,TRH,0,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+FSH,TSH,1,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+Estradiol,TSH,0,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+LH,TSH,1,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+Progesterone,TSH,0,both,False,3,humoral,M-M,endobiogenic,thyrotropic,axis coupling (modulatory),hedayat2_15,proposed,
+TRH,GHRH,1,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+TSH,GHRH,0,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+TSH,GH,1,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+T4,GH,0,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+ACTH,GH,1,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+Cortisol,GH,0,both,False,3,humoral,M-M,endobiogenic,somatotropic,axis coupling (modulatory),hedayat2_18,proposed,
+Cortisol,calm_alertness,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_100,proposed,
+Cortisol,focus,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_100,proposed,
+DHEA,creativity,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_110,proposed,
+DHEA,irritability,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_110,proposed,
+DHEA,resilience,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_110,proposed,
+DHEA,adaptation_to_stress,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_110,proposed,
+Aldosterone,central_adaptation_response,-1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_114,proposed,
+Angiotensin II,salt_craving,1,both,False,3,humoral,M-P,endobiogenic,terrain,hormone -> terrain process,hedayat_114,proposed,
+ACE,Angiotensin II,1,both,False,1,humoral,M-M,physiological,corticotropic,converts AngI -> AngII (ACE-inhibitor target),,audited,island reconnection: ACE
+ACE,Bradykinin,-1,both,False,1,humoral,M-M,physiological,cardiovascular,degrades bradykinin (kininase II),,audited,island reconnection: ACE
+5-alpha-reductase,DHT,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,T -> DHT (saw palmetto target),,audited,island reconnection: 5aR
+11b-HSD2,sodium_excretion,1,both,False,2,humoral,M-P,physiological,renal,inactivates local cortisol; licorice inhibits it -> Na retention,,audited,island reconnection: 11bHSD2
+Xanthine oxidase,oxidative_damage,1,both,False,2,humoral,M-P,physiological,inflammation_redox_tissue,XO generates ROS,,audited,connects urate->redox
+serum_urate,acute_inflammation,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,urate crystals -> gout/inflammation,,audited,connects urate->inflammation
+intestinal_barrier_permeability,acute_inflammation,1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,leaky gut -> systemic inflammation,,audited,island reconnection: GLP2/barrier
+thrombopoiesis,platelet_aggregation,1,both,False,2,functional,P-P,physiological,hematological,more platelets -> aggregation capacity,,audited,island reconnection: TPO
+chronic_inflammation,thrombopoiesis,1,both,False,2,functional,P-P,physiological,hematological,reactive thrombocytosis,,audited,island reconnection: TPO
+fibrinolysis,coagulation,-1,both,False,1,functional,P-P,physiological,hematological,fibrinolysis opposes the clot,,audited,island reconnection: tPA
+Aldosterone,chloride_excretion,-1,both,False,2,humoral,M-P,physiological,renal,Cl follows Na (reabsorption),,audited,island reconnection: chloride
+Acetylcholine,sweating,1,both,False,1,wiring,M-P,physiological,neuro_thermoregulation,cholinergic sudomotor,,audited,orphan reconnection: sweating
+Prostaglandin E2,body_temperature_setpoint,1,both,False,1,humoral,M-P,physiological,neuro_thermoregulation,pyrogen (fever),,audited,orphan reconnection: temperature
+T3,body_temperature_setpoint,1,both,False,2,humoral,M-P,physiological,neuro_thermoregulation,thyroid thermogenesis,,audited,orphan reconnection: temperature
+Histamine,capillary_permeability,1,both,False,1,humoral,M-P,physiological,cardiovascular,increases capillary permeability,,audited,orphan reconnection: capillary
+acute_inflammation,capillary_permeability,1,both,False,1,functional,P-P,physiological,cardiovascular,inflammation increases permeability,,audited,orphan reconnection: capillary
+ureagenesis,nitrogenous_waste_excretion,1,both,False,1,functional,P-P,physiological,renal,urea -> N excretion,,audited,orphan reconnection: nitrogen
+glomerular_filtration,nitrogenous_waste_excretion,1,both,False,1,functional,P-P,physiological,renal,filtration carries N,,audited,orphan reconnection: nitrogen
+acid_base_status,serum_potassium,-1,both,False,2,functional,P-P,physiological,renal,acidosis -> hyperkalemia (shift),,audited,orphan reconnection: acid-base
+immune_effector_activity,microbial_load,-1,both,False,1,functional,P-P,physiological,inflammation_redox_tissue,immunity reduces microbial load,,audited,microbial endpoint
+Angiotensin II,ROS,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,AngII via AT1 activates NADPH oxidase (NOX) -> superoxide in vascular smooth muscle and endothelium,"Griendling et al. 1994, Circ Res 74:1141",audited,closes the pro-oxidant route of AngII; balances ACE->Bradykinin->inflammation
+Angiotensin II,NF-kB,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,AngII via AT1 activates NF-kB -> cytokines/adhesion molecules (vascular inflammation),"Suzuki et al. 2003, Int J Biochem Cell Biol 35:881",audited,closes the pro-inflammatory route of AngII
+Renin,Angiotensin I,1,both,False,1,humoral,M-M,physiological,corticotropic,renin cleaves angiotensinogen,,audited,added in v1.0
+serum_potassium,Aldosterone,1,both,True,1,functional,P-M,physiological,corticotropic,hyperkalemia stimulates zona glomerulosa,,audited,added in v1.0
+Aromatase,Estradiol,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,aromatization of testosterone,,audited,added in v1.0
+D2,T3,1,both,False,1,humoral,M-M,physiological,thyrotropic,deiodinase 2: T4 -> T3,,audited,added in v1.0
+D3,rT3,1,both,False,1,humoral,M-M,physiological,thyrotropic,deiodinase 3: T4 -> rT3,,audited,added in v1.0
+D3,T3,-1,both,False,1,humoral,M-M,physiological,thyrotropic,deiodinase 3 inactivates T3 -> T2,,audited,added in v1.0
+extracellular_volume,ANP,1,both,True,1,functional,P-M,physiological,cardiovascular,atrial stretch,,audited,added in v1.0
+extracellular_volume,BNP,1,both,True,1,functional,P-M,physiological,cardiovascular,ventricular stretch,,audited,added in v1.0
+blood_pressure,Renin,-1,both,True,1,functional,P-M,physiological,corticotropic,afferent arteriole baroreceptor,,audited,added in v1.0
+capillary_permeability,extracellular_volume,-1,both,False,2,functional,P-P,physiological,renal,plasma extravasation; the node acts as effective circulating volume,,audited,added in v1.0
+plasma_osmolality,Vasopressin,1,both,True,1,functional,P-M,physiological,cardiovascular,hypothalamic osmoreceptors,,audited,added in v1.0
+serum_sodium,plasma_osmolality,1,both,False,1,functional,P-P,physiological,renal,sodium is the main extracellular osmole,,audited,added in v1.0
+gallbladder_emptying,bile_flow,1,both,False,1,functional,P-P,physiological,hepatobiliary,bile discharge into the duodenum,,audited,added in v1.0
+hepatocellular_integrity,biotransformation,1,both,False,1,functional,P-P,physiological,hepatobiliary,functional hepatocellular mass,,audited,added in v1.0
+hepatocellular_integrity,hepatic_synthesis,1,both,False,1,functional,P-P,physiological,hepatobiliary,functional hepatocellular mass,,audited,added in v1.0
+energy_intake,CCK,1,both,True,1,functional,P-M,physiological,digestive,luminal nutrients stimulate enteroendocrine cells,,audited,added in v1.0
+energy_intake,GIP,1,both,True,1,functional,P-M,physiological,pancreas_metabolism,luminal nutrients stimulate enteroendocrine cells,,audited,added in v1.0
+energy_intake,GLP-1,1,both,True,1,functional,P-M,physiological,pancreas_metabolism,luminal nutrients stimulate enteroendocrine cells,,audited,added in v1.0
+energy_intake,PYY,1,both,True,1,functional,P-M,physiological,digestive,luminal nutrients stimulate enteroendocrine cells,,audited,added in v1.0
+energy_intake,Ghrelin,-1,both,True,1,functional,P-M,physiological,somatotropic,intake suppresses ghrelin,,audited,added in v1.0
+protein_load,Gastrin,1,both,False,1,functional,P-M,physiological,digestive,peptides and amino acids stimulate G cells,,audited,added in v1.0
+Somatostatin,Gastrin,-1,both,False,1,humoral,M-M,physiological,digestive,paracrine inhibition of G cells,,audited,added in v1.0
+pancreatic_exocrine_secretion,Lipase,1,both,False,1,functional,P-M,physiological,digestive,acinar secretion,,audited,added in v1.0
+pancreatic_exocrine_secretion,alpha-amylase,1,both,False,1,functional,P-M,physiological,digestive,acinar secretion,,audited,added in v1.0
+salivation,alpha-amylase,1,both,False,1,functional,P-M,physiological,digestive,salivary amylase,,audited,added in v1.0
+adiposity,Leptin,1,both,True,1,functional,P-M,physiological,pancreas_metabolism,secretion proportional to fat mass,,audited,added in v1.0
+adiposity,Adiponectin,-1,both,False,1,functional,P-M,physiological,pancreas_metabolism,falls with obesity,,audited,added in v1.0
+glycemia,plasma_osmolality,1,both,False,1,functional,P-P,physiological,renal,glucose is an effective osmole,,audited,added in v1.0
+microbial_load,acute_inflammation,1,both,False,1,functional,P-P,physiological,inflammation_redox_tissue,PAMPs activate innate immunity,,audited,added in v1.0
+microbial_load,immune_effector_activity,1,both,True,1,functional,P-P,physiological,inflammation_redox_tissue,effector activation,,audited,added in v1.0
+intestinal_barrier_permeability,microbial_load,1,both,False,2,functional,P-P,physiological,digestive,bacterial translocation,,audited,added in v1.0
+renal_integrity,EPO,1,both,False,1,functional,P-M,physiological,hematological,synthesis by peritubular fibroblasts,,audited,added in v1.0
+chronic_inflammation,Hepcidin,1,both,False,1,functional,P-M,physiological,hematological,IL-6 induces hepcidin,,audited,added in v1.0
+iron_status,Hepcidin,1,both,True,1,functional,P-M,physiological,hematological,iron sensing (BMP6),,audited,added in v1.0
+hepatic_synthesis,TPO,1,both,False,1,functional,P-M,physiological,hematological,hepatic synthesis of thrombopoietin,,audited,added in v1.0
+arterial_wall_integrity,Thrombin,-1,both,False,2,functional,P-M,physiological,hematological,endothelial damage exposes tissue factor,,audited,added in v1.0
+Thrombin,tPA,1,both,False,2,humoral,M-M,physiological,hematological,endothelial tPA release,,audited,added in v1.0
+adaptive_immune_activity,tumor_burden,-1,both,False,2,functional,P-P,physiological,inflammation_redox_tissue,immune surveillance,,audited,added in v1.0
+Estradiol,Oxytocin,1,both,False,2,humoral,M-M,physiological,gonadotropic_reproductive,estrogens increase oxytocin synthesis and receptors,,audited,added in v1.0
+DHEA,Androstenedione,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,3β-HSD,,audited,added in v1.0
+Androstenedione,Testosterone,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,17β-HSD,,audited,added in v1.0
+Androstenedione,Estrone,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,aromatase,,audited,added in v1.0
+Estrone,Estradiol,1,both,False,1,humoral,M-M,physiological,gonadotropic_reproductive,17β-HSD,,audited,added in v1.0
+5-LOX,Cysteinyl leukotrienes,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,5-LOX -> LTA4 -> LTC4,,audited,added in v1.0
+Cysteinyl leukotrienes,bronchial_tone,1,both,False,1,humoral,M-P,physiological,respiratory,CysLT1 on bronchial smooth muscle,,audited,added in v1.0
+Cysteinyl leukotrienes,allergic_response,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,mediator of the late allergic phase,,audited,added in v1.0
+Cysteinyl leukotrienes,capillary_permeability,1,both,False,1,humoral,M-P,physiological,cardiovascular,increase vascular permeability,,audited,added in v1.0
+acute_inflammation,leukopoiesis,1,both,False,1,functional,P-P,physiological,hematological,"emergency granulopoiesis (IL-1, IL-6, G-CSF)",,audited,added in v1.0
+Cortisol,bone_formation,-1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,inhibits osteoblasts,,audited,added in v1.0
+energy_expenditure,heat_production,1,both,False,1,functional,P-P,physiological,neuro_thermoregulation,thermogenesis,,audited,added in v1.0
+heat_production,core_body_temperature,1,both,False,1,stock-flow,P-P,physiological,neuro_thermoregulation,heat input,,audited,added in v1.0
+sweating,core_body_temperature,-1,both,False,1,stock-flow,P-P,physiological,neuro_thermoregulation,evaporative loss,,audited,added in v1.0
+body_temperature_setpoint,sweating,-1,both,False,1,functional,P-P,physiological,neuro_thermoregulation,high set point conserves heat,,audited,added in v1.0
+core_body_temperature,sweating,1,both,True,1,functional,P-P,physiological,neuro_thermoregulation,central thermoreceptors,,audited,added in v1.0
+bronchial_tone,alveolar_ventilation,-1,both,False,1,functional,P-P,physiological,respiratory,airway resistance,,audited,added in v1.0
+alveolar_ventilation,acid_base_status,1,both,False,1,functional,P-P,physiological,renal,CO2 elimination raises pH,,audited,added in v1.0
+alveolar_ventilation,tissue_oxygenation,1,both,False,1,functional,P-P,physiological,respiratory,PaO2,,audited,added in v1.0
+acid_base_status,alveolar_ventilation,-1,both,True,1,functional,P-P,physiological,respiratory,respiratory compensation,,audited,added in v1.0
+mucociliary_clearance,microbial_load,-1,both,False,2,functional,P-P,physiological,respiratory,clearance of inhaled pathogens,,audited,added in v1.0
+serum_chloride,acid_base_status,-1,both,False,1,functional,P-P,physiological,renal,hyperchloremic acidosis,,audited,added in v1.0
+tissue_oxygenation,EPO,-1,both,True,1,functional,P-M,physiological,hematological,renal HIF,,audited,added in v1.0
+erythropoiesis,tissue_oxygenation,1,both,False,2,functional,P-P,physiological,respiratory,O2 carrying capacity,,audited,added in v1.0
+erythrocyte_integrity,tissue_oxygenation,1,both,False,2,functional,P-P,physiological,respiratory,O2 carrying capacity,,audited,added in v1.0
+COX-1,Thromboxane,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,platelet TXA2,,audited,added in v1.0
+COX-1,Prostaglandin E2,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,constitutive PGE2 (gastric mucosa),,audited,added in v1.0
+COX-2,Prostacyclin,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,endothelial PGI2,,audited,added in v1.0
+sympathetic_tone,Noradrenaline,1,both,False,1,wiring,P-M,physiological,autonomic,release at postganglionic terminals,,audited,added in v1.0
+sympathetic_tone,Adrenaline,1,both,False,1,wiring,P-M,physiological,autonomic,adrenal medulla,,audited,added in v1.0
+vagal_tone,Acetylcholine,1,both,False,1,wiring,P-M,physiological,autonomic,parasympathetic release,,audited,added in v1.0
+blood_pressure,sympathetic_tone,-1,both,True,1,wiring,P-P,physiological,autonomic,baroreflex,,audited,added in v1.0
+blood_pressure,vagal_tone,1,both,True,1,wiring,P-P,physiological,autonomic,baroreflex,,audited,added in v1.0
+sympathetic_tone,alpha_sympathetic,1,both,False,3,wiring,P-M,endobiogenic,autonomic,endobiogenic reading of sympathetic tone,,proposed,added in v1.0
+sympathetic_tone,beta_sympathetic,1,both,False,3,wiring,P-M,endobiogenic,autonomic,endobiogenic reading of sympathetic tone,,proposed,added in v1.0
+vagal_tone,parasympathetic,1,both,False,3,wiring,P-M,endobiogenic,autonomic,endobiogenic reading of vagal tone,,proposed,added in v1.0
+iNOS,NO_iNOS,1,both,False,1,humoral,M-M,physiological,inflammation_redox_tissue,inducible NO synthesis,,audited,added in v1.0
+NO_iNOS,oxidative_damage,1,both,False,1,humoral,M-P,physiological,inflammation_redox_tissue,peroxynitrite,,audited,added in v1.0
+Calcitriol,calcium_absorption,1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,TRPV6/calbindin,,audited,added in v1.0
+Calcitriol,phosphate_absorption,1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,NaPi-IIb,,audited,added in v1.0
+Calcitriol,PTH,-1,both,True,1,humoral,M-M,physiological,mineral_musculoskeletal,parathyroid VDR,,audited,added in v1.0
+FGF23,Calcitriol,-1,both,False,1,humoral,M-M,physiological,mineral_musculoskeletal,inhibits 1α-hydroxylase,,audited,added in v1.0
+FGF23,phosphate_excretion,1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,internalizes NaPi-IIa,,audited,added in v1.0
+PTH,Calcitriol,1,both,False,1,humoral,M-M,physiological,mineral_musculoskeletal,activates 1α-hydroxylase,,audited,added in v1.0
+PTH,calcium_excretion,-1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,distal Ca reabsorption,,audited,added in v1.0
+PTH,phosphate_excretion,1,both,False,1,humoral,M-P,physiological,mineral_musculoskeletal,phosphaturia,,audited,added in v1.0
+bone_formation,serum_calcium,-1,both,False,2,stock-flow,P-P,physiological,mineral_musculoskeletal,Ca deposition in bone,,audited,added in v1.0
+bone_resorption,serum_calcium,1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,release of bone Ca,,audited,added in v1.0
+calcium_absorption,serum_calcium,1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,inflow,,audited,added in v1.0
+calcium_excretion,serum_calcium,-1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,outflow,,audited,added in v1.0
+phosphate_absorption,serum_phosphate,1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,inflow,,audited,added in v1.0
+phosphate_excretion,serum_phosphate,-1,both,False,1,stock-flow,P-P,physiological,mineral_musculoskeletal,outflow,,audited,added in v1.0
+serum_calcium,Calcitonin,1,both,True,1,functional,P-M,physiological,mineral_musculoskeletal,C cells,,audited,added in v1.0
+serum_calcium,PTH,-1,both,True,1,functional,P-M,physiological,mineral_musculoskeletal,parathyroid CaSR,,audited,added in v1.0
+serum_calcium,skeletal_muscle_tone,-1,both,False,1,functional,P-P,physiological,mineral_musculoskeletal,hypocalcemia increases neuromuscular excitability,,audited,added in v1.0
+serum_phosphate,FGF23,1,both,True,1,functional,P-M,physiological,mineral_musculoskeletal,phosphate sensing,,audited,added in v1.0
+alpha_sympathetic,GHRH,1,both,False,2,wiring,M-M,endobiogenic,somatotropic,α2-adrenergic stimulation of GHRH secretion,,proposed,added in v1.0
+beta_sympathetic,GH,-1,chronic,False,2,wiring,M-M,endobiogenic,somatotropic,β-adrenergic tone inhibits GH (via somatostatin),,proposed,added in v1.0

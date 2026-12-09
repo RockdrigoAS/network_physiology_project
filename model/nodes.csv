@@ -1,203 +1,219 @@
-id,stratum,layer,module,integrator,node_type,role,notes
-CRH,M,physiological,corticotropo,False,hormona_hipotalamica,readout,
-POMC,M,physiological,corticotropo,False,precursor,readout,proteólisis -> ACTH/aMSH/b-endorfina/lipotropinas
-ACTH,M,physiological,corticotropo,False,hormona_hipofisaria,readout,
-alpha-MSH,M,physiological,corticotropo,False,peptido,readout,
-beta-endorphin,M,physiological,corticotropo,False,peptido,readout,
-Lipotropins,M,physiological,corticotropo,False,peptido,readout,
-Cortisol,M,physiological,corticotropo,False,hormona_periferica,readout,
-DHEA,M,physiological,corticotropo,False,hormona_periferica,readout,
-Angiotensinogen,M,physiological,corticotropo,False,sustrato,readout,
-Renin,M,physiological,corticotropo,False,enzima,readout,§5.5 enzima-nodo
-Angiotensin I,M,physiological,corticotropo,False,intermediario,readout,
-Angiotensin II,M,physiological,corticotropo,False,peptido_efector,readout,2do loop / RAAS
-Aldosterone,M,physiological,corticotropo,False,hormona_periferica,readout,2do loop
-ACE,M,physiological,corticotropo,False,enzima,readout,§5.5 enzima-nodo
-11b-HSD2,M,physiological,corticotropo,False,enzima,readout,aristas a P pendientes
-TRH,M,physiological,tirotropo,False,hormona_hipotalamica,readout,multi-membresia
-TSH,M,physiological,tirotropo,False,hormona_hipofisaria,readout,
-T4,M,physiological,tirotropo,False,hormona_periferica,readout,
-T3,M,physiological,tirotropo,False,hormona_periferica,readout,
-rT3,M,physiological,tirotropo,False,metabolito,readout,ruta inactivadora
-D2,M,physiological,tirotropo,False,enzima,readout,deiodinasa
-D3,M,physiological,tirotropo,False,enzima,readout,deiodinasa
-GHRH,M,physiological,somatotropo,False,hormona_hipotalamica,readout,
-Somatostatin,M,physiological,somatotropo,False,hormona,readout,multi-membresia
-GH,M,physiological,somatotropo,False,hormona_hipofisaria,readout,
-IGF-1,M,physiological,somatotropo,False,factor_periferico,readout,
-Ghrelin,M,physiological,somatotropo,False,hormona,readout,multi-membresia
-Glucose,M,physiological,pancreatico,False,sustrato,readout,handoff la etiqueta 'cross 2B' pero es entidad S (concentracion)
-Insulin,M,physiological,pancreatico,False,hormona,readout,
-Glucagon,M,physiological,pancreatico,False,hormona,readout,
-GLP-1,M,physiological,pancreatico,False,hormona_incretina,readout,
-GIP,M,physiological,pancreatico,False,hormona_incretina,readout,
-Amylin,M,physiological,pancreatico,False,hormona,readout,
-Protein load,M,physiological,pancreatico,False,sustrato,readout,nodo de entrada
-Prolactin,M,physiological,prolactina,False,hormona_hipofisaria,readout,1er loop inhibitorio (dopamina)
-GnRH,M,physiological,gonadotropo,False,hormona_hipotalamica,readout,
-LH,M,physiological,gonadotropo,False,hormona_hipofisaria,readout,
-FSH,M,physiological,gonadotropo,False,hormona_hipofisaria,readout,
-Inhibin,M,physiological,gonadotropo,False,hormona,readout,
-Activin,M,physiological,gonadotropo,False,hormona,readout,
-Testosterone,M,physiological,gonadotropo,False,hormona_periferica,readout,
-Estradiol,M,physiological,gonadotropo,False,hormona_periferica,readout,
-Progesterone,M,physiological,gonadotropo,False,hormona_periferica,readout,
-DHT,M,physiological,gonadotropo,False,hormona_periferica,readout,
-5-alpha-reductase,M,physiological,gonadotropo,False,enzima,readout,§5.5 enzima-nodo
-Aromatase,M,physiological,gonadotropo,False,enzima,readout,§5.5 enzima-nodo
-Androstenedione,M,physiological,gonadotropo,False,intermediario,readout,EMBEBIDA (no nodo pleno)
-Acetylcholine,M,physiological,SNA,False,neurotransmisor,readout,piSigma
-Noradrenaline,M,physiological,SNA,False,neurotransmisor,readout,alfa/beta Sigma
-Adrenaline,M,physiological,SNA,False,neurohormona,readout,betaSigma
-Dopamine,M,physiological,SNA,False,neurotransmisor,readout,multi; alfaSigma central + PIF
-Serotonin,M,physiological,SNA,False,neurotransmisor,readout,AMBIGUO: citada como multi-membresia (piSigma central) pero NO enumerada como no
-Nitric oxide,M,physiological,vascular_volumen,False,gasotransmisor,internal,vasodilatador endotelial (cGMP); blanco de plantas
-eNOS,M,physiological,vascular_volumen,False,enzima,internal,§5.5(a); produce NO; blanco de inducción (M->M: eNOS->Nitric oxide)
-Endothelin-1,M,physiological,vascular_volumen,False,peptido,internal,vasoconstrictor (ETA)
-Vasopressin,M,physiological,vascular_volumen,False,hormona,internal,ADH; V1 vascular / V2 renal
-ANP,M,physiological,vascular_volumen,False,hormona,internal,natriuretico auricular
-BNP,M,physiological,vascular_volumen,False,hormona,internal,natriuretico ventricular
-Bradykinin,M,physiological,vascular_volumen,False,peptido,internal,vasodilatador; sustrato de ACE (M->M: ACE -| Bradykinin)
-Leptin,M,physiological,adiposo,False,adipoquina,internal,saciedad; acoplada a adiposity
-Adiponectin,M,physiological,adiposo,False,adipoquina,internal,mejora sensibilidad a insulina
-Xanthine oxidase,M,physiological,metabolico,False,enzima,internal,"§5.5(a,b); purinas->urato + ROS"
-HMG-CoA reductase,M,physiological,metabolico,False,enzima,internal,§5.5(a); sintesis de colesterol (blanco estatina)
-Histamine,M,physiological,autacoides_eicosanoides,False,autacoide,internal,"mastocito; H1 broncoconstriccion, secrecion gastrica, vasodilatacion"
-Leukotriene B4,M,physiological,autacoides_eicosanoides,False,eicosanoide,internal,"5-LOX; broncoconstriccion, quimiotaxis"
-CCK,M,physiological,enteroendocrino,False,hormona,internal,contraccion vesicular; relaja esfinter de Oddi
-Secretin,M,physiological,enteroendocrino,False,hormona,internal,coleresis/secrecion de bicarbonato
-Gastrin,M,physiological,enteroendocrino,False,hormona,internal,estimula secrecion acida gastrica
-Motilin,M,physiological,enteroendocrino,False,hormona,internal,complejo motor migratorio
-PYY,M,physiological,enteroendocrino,False,hormona,internal,saciedad
-GLP-2,M,physiological,enteroendocrino,False,hormona,internal,trofismo/barrera intestinal
-Prostaglandin E2,M,physiological,autacoides_eicosanoides,False,eicosanoide,internal,"COX; citoproteccion gastrica, inhibe acido, inflamacion"
-alpha-glucosidase,M,physiological,enzima_digestiva,False,enzima,internal,§5.5a; digestion de carbohidratos (blanco acarbosa)
-alpha-amylase,M,physiological,enzima_digestiva,False,enzima,internal,§5.5a; digestion de almidon
-Lipase,M,physiological,enzima_digestiva,False,enzima,internal,§5.5a; digestion de lipidos (blanco orlistat)
-NF-kB,M,physiological,inflamacion,False,factor_transcripcion,internal,TF pro-inflamatorio; activado por ROS
-iNOS,M,physiological,inflamacion,False,enzima,internal,§5.5a; NO inflamatorio/nitrosativo
-COX-2,M,physiological,inflamacion,False,enzima,internal,"§5.5a,b; -> PGE2/TXA2 (blanco AINE)"
-5-LOX,M,physiological,inflamacion,False,enzima,internal,§5.5a; -> leucotrienos
-EPO,M,physiological,renal_hematopoyetico,False,hormona,internal,eritropoyetina
-TPO,M,physiological,renal_hematopoyetico,False,hormona,internal,trombopoyetina
-Thrombin,M,physiological,hemostasia,False,enzima,internal,cascada de coagulacion
-tPA,M,physiological,hemostasia,False,enzima,internal,activador de plasminogeno
-Hepcidin,M,physiological,renal_hematopoyetico,False,hormona,internal,regulador maestro del hierro
-Thromboxane,M,physiological,autacoides_eicosanoides,False,eicosanoide,internal,TXA2; agregante/vasoconstrictor
-Prostacyclin,M,physiological,autacoides_eicosanoides,False,eicosanoide,internal,PGI2; antiagregante/vasodilatador
-GABA,M,physiological,SNA,False,neurotransmisor,internal,inhibitorio principal (GABA-A)
-Glutamate,M,physiological,SNA,False,neurotransmisor,internal,excitatorio principal (NMDA/AMPA)
-Melatonin,M,physiological,pineal,False,hormona,internal,ritmo circadiano/sueno
-BDNF,M,physiological,SNA,False,neurotrofina,internal,plasticidad/neuroproteccion
-PTH,M,physiological,mineral_oseo,False,hormona,internal,paratohormona; moviliza calcio
-Calcitonin,M,physiological,mineral_oseo,False,hormona,internal,inhibe resorcion osea
-Calcitriol,M,physiological,mineral_oseo,False,hormona,internal,"1,25-(OH)2-D3; absorcion de Ca"
-Oxytocin,M,physiological,gonadotropo,False,hormona,internal,contraccion uterina / eyeccion de leche
-TGF-beta,M,physiological,tisular,False,factor_crecimiento,internal,cicatrizacion y fibrosis
-alpha_sympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,driver autonomico alfa
-beta_sympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,driver autonomico beta
-parasympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,driver parasimpatico
-blood_pressure,P,physiological,cardiovascular,True,state,,integrador
-cardiac_chronotropy,P,physiological,cardiovascular,False,state,,
-cardiac_inotropy,P,physiological,cardiovascular,False,parameter,,contractilidad
-cardiac_conduction,P,physiological,cardiovascular,False,parameter,,conducción/excitabilidad; antiarrítmico
-arterial_tone,P,physiological,cardiovascular,False,parameter,,resistencia periférica
-venous_tone,P,physiological,cardiovascular,False,parameter,,vasos de capacitancia
-capillary_resistance,P,physiological,cardiovascular,False,parameter,,permeabilidad/fragilidad capilar (polo no patológico)
-arterial_wall_integrity,P,physiological,cardiovascular,False,integrity,,
-myocardial_integrity,P,physiological,cardiovascular,False,integrity,,cardiotoxicidad
-glomerular_filtration,P,physiological,renal,False,flow,,
-water_excretion,P,physiological,renal,False,flow,,diuresis
-sodium_excretion,P,physiological,renal,False,flow,,natriuresis
-chloride_excretion,P,physiological,renal,False,flow,,
-potassium_excretion,P,physiological,renal,False,flow,,
-nitrogenous_waste_excretion,P,physiological,renal,False,flow,,relación con ureagénesis
-urate_excretion,P,physiological,renal,False,flow,,
-urinary_pH,P,physiological,renal,False,state,,acidificación urinaria
-glomerular_barrier,P,physiological,renal,False,integrity,,
-renal_integrity,P,physiological,renal,False,integrity,,nefroprotección
-extracellular_volume,P,physiological,renal,False,state,,
-serum_sodium,P,physiological,renal,False,state,,
-serum_potassium,P,physiological,renal,False,state,,caso regaliz
-serum_chloride,P,physiological,renal,False,state,,
-plasma_osmolality,P,physiological,renal,False,state,,
-acid_base_status,P,physiological,renal,False,state,,
-ureteral_tone,P,physiological,renal,False,parameter,,cólico renal / antiespasmódico
-hepatocellular_integrity,P,physiological,hepatobiliary,False,integrity,,
-bile_flow,P,physiological,hepatobiliary,False,flow,,colestasis = ↓
-gallbladder_emptying,P,physiological,hepatobiliary,False,flow,,colagogo vs colerético (bile_flow)
-biotransformation,P,physiological,hepatobiliary,False,flow,,Fase I/II; CYP = canal
-hepatic_synthesis,P,physiological,hepatobiliary,False,flow,,
-ureagenesis,P,physiological,hepatobiliary,False,flow,,ciclo urea; disposición de N
-biliary_tone,P,physiological,hepatobiliary,False,parameter,,cólico biliar / antiespasmódico
-gastric_secretion,P,physiological,digestive,False,flow,,
-gastric_mucosal_integrity,P,physiological,digestive,False,integrity,,
-gi_motility,P,physiological,digestive,False,state,,tránsito; tono liso GI
-pancreatic_exocrine_secretion,P,physiological,digestive,False,flow,,enzimas/bicarbonato
-appetite,P,physiological,digestive,False,state,,impulso; leptina/grelina/PYY
-carbohydrate_digestion,P,physiological,digestive,False,flow,,α-glucosidasa/amilasa (enzima-nodo)
-lipid_digestion,P,physiological,digestive,False,flow,,lipasa (enzima-nodo)
-intestinal_barrier_permeability,P,physiological,digestive,False,parameter,,
-salivation,P,physiological,digestive,False,flow,,
-bronchial_tone,P,physiological,respiratory,False,parameter,,broncodilatación
-mucociliary_clearance,P,physiological,respiratory,False,flow,,expectorante/mucolítico
-cough_reflex,P,physiological,respiratory,False,parameter,,antitusivo
-glycemia,P,physiological,metabolic,True,state,,integrador; secrecion de insulina vive en M (ver Opcion A)
-hepatic_glucose_production,P,physiological,metabolic,False,flow,,
-peripheral_glucose_uptake,P,physiological,metabolic,False,flow,,
-insulin_sensitivity,P,physiological,metabolic,False,parameter,,
-plasma_lipids,P,physiological,metabolic,True,state,,integrador
-hepatic_lipid_content,P,physiological,metabolic,False,state,,esteatosis
-adiposity,P,physiological,metabolic,True,state,,integrador
-energy_intake,P,physiological,metabolic,False,flow,,
-energy_expenditure,P,physiological,metabolic,False,flow,,
-serum_urate,P,physiological,metabolic,False,state,,purinas
-urate_production,P,physiological,metabolic,False,flow,,xantina oxidasa
-antioxidant_capacity,P,physiological,redox,False,state,,instanciar por compartimento
-oxidative_damage,P,physiological,redox,False,integrity,,instanciar por compartimento
-acute_inflammation,P,physiological,inflammation,False,state,,edema = canal
-chronic_inflammation,P,physiological,inflammation,False,state,,
-immune_effector_activity,P,physiological,inflammation,False,state,,
-adaptive_immune_activity,P,physiological,inflammation,False,state,,
-allergic_response,P,physiological,inflammation,False,state,,IgE/mastocito; antihistamínico
-body_temperature_setpoint,P,physiological,thermoregulation,False,state,,homeostasis hipotalámica; fiebre = desplazamiento del setpoint
-sweating,P,physiological,thermoregulation,False,flow,,efector de termorregulación
-erythropoiesis,P,physiological,hematological,False,flow,,
-leukopoiesis,P,physiological,hematological,False,flow,,serie blanca
-thrombopoiesis,P,physiological,hematological,False,flow,,
-coagulation,P,physiological,hematological,False,state,,
-platelet_aggregation,P,physiological,hematological,False,parameter,,antiagregante (función)
-fibrinolysis,P,physiological,hematological,False,flow,,
-iron_status,P,physiological,hematological,False,state,,
-erythrocyte_integrity,P,physiological,hematological,False,integrity,,
-tissue_repair,P,physiological,tissue,False,flow,,cierre de herida/epitelización
-matrix_deposition,P,physiological,tissue,False,integrity,,locus: herida cutánea (reparación) / órgano (fibrosis)
-cell_proliferation,P,physiological,tissue,False,flow,,transversal celular
-skeletal_muscle_tone,P,physiological,musculoskeletal,False,parameter,,
-bone_mass,P,physiological,musculoskeletal,False,state,,remodelado óseo
-bone_formation,P,physiological,musculoskeletal,False,flow,,
-bone_resorption,P,physiological,musculoskeletal,False,flow,,
-nociception,P,physiological,neurobehavioral,False,state,,
-sleep,P,physiological,neurobehavioral,False,state,,sedante/hipnótico
-affect,P,physiological,neurobehavioral,False,state,,
-anxiety,P,physiological,neurobehavioral,False,state,,
-seizure_threshold,P,physiological,neurobehavioral,False,parameter,,umbral convulsivo
-neuronal_integrity,P,physiological,neurobehavioral,False,integrity,,neuroprotección
-nerve_conduction,P,physiological,neurobehavioral,False,parameter,,conducción nerviosa local; neuropatía
-cognition_memory,P,physiological,neurobehavioral,False,state,,
-locomotor_activity,P,physiological,neurobehavioral,False,state,,
-spermatogenesis,P,physiological,reproductive,False,flow,,
-uterine_tone,P,physiological,reproductive,False,parameter,,dismenorrea/antiespasmódico; emenagogo
-lactation,P,physiological,reproductive,False,flow,,
-tumor_burden,endpoint,physiological,—,False,endpoint,,no es proceso del huésped
-microbial_load,endpoint,physiological,—,False,endpoint,,no es proceso del huésped
-adaptation_to_stress,P,endobiogenic,terrain,False,state,,
-central_adaptation_response,P,endobiogenic,terrain,False,state,,
-resilience,P,endobiogenic,terrain,False,state,,
-calm_alertness,P,endobiogenic,terrain,False,state,,
-focus,P,endobiogenic,terrain,False,state,,
-creativity,P,endobiogenic,terrain,False,state,,
-irritability,P,endobiogenic,terrain,False,state,,
-salt_craving,P,endobiogenic,terrain,False,state,,
-Nrf2,M,physiological,redox,False,factor_transcripcion,internal,maestro antioxidante (ARE)
-ROS,M,physiological,redox,False,especie_reactiva,internal,especies reactivas de oxigeno
+id,stratum,layer,module,integrator,node_type,role,notes,system,emunctory
+CRH,M,physiological,corticotropic,False,hypothalamic_hormone,readout,,corticotropic,
+POMC,M,physiological,corticotropic,False,precursor,readout,proteolysis -> ACTH/aMSH/b-endorphin/lipotropins,corticotropic,
+ACTH,M,physiological,corticotropic,False,pituitary_hormone,readout,,corticotropic,
+alpha-MSH,M,physiological,corticotropic,False,peptide,readout,,corticotropic,
+beta-endorphin,M,physiological,corticotropic,False,peptide,readout,,corticotropic,
+Lipotropins,M,physiological,corticotropic,False,peptide,readout,,corticotropic,
+Cortisol,M,physiological,corticotropic,False,peripheral_hormone,readout,,corticotropic,
+DHEA,M,physiological,corticotropic,False,peripheral_hormone,readout,,corticotropic,
+Angiotensinogen,M,physiological,corticotropic,False,substrate,readout,,corticotropic,
+Renin,M,physiological,corticotropic,False,enzyme,readout,enzyme node,corticotropic,
+Angiotensin I,M,physiological,corticotropic,False,intermediate,readout,,corticotropic,
+Angiotensin II,M,physiological,corticotropic,False,effector_peptide,readout,second loop / RAAS,corticotropic,
+Aldosterone,M,physiological,corticotropic,False,peripheral_hormone,readout,second loop,corticotropic,
+ACE,M,physiological,corticotropic,False,enzyme,readout,enzyme node,corticotropic,
+11b-HSD2,M,physiological,corticotropic,False,enzyme,readout,edges to P pending,corticotropic,
+TRH,M,physiological,thyrotropic,False,hypothalamic_hormone,readout,multi-membership,thyrotropic,
+TSH,M,physiological,thyrotropic,False,pituitary_hormone,readout,,thyrotropic,
+T4,M,physiological,thyrotropic,False,peripheral_hormone,readout,,thyrotropic,
+T3,M,physiological,thyrotropic,False,peripheral_hormone,readout,,thyrotropic,
+rT3,M,physiological,thyrotropic,False,metabolite,readout,inactivating route,thyrotropic,
+D2,M,physiological,thyrotropic,False,enzyme,readout,deiodinase,thyrotropic,
+D3,M,physiological,thyrotropic,False,enzyme,readout,deiodinase,thyrotropic,
+GHRH,M,physiological,somatotropic,False,hypothalamic_hormone,readout,,somatotropic,
+Somatostatin,M,physiological,somatotropic,False,hormone,readout,multi-membership,somatotropic,
+GH,M,physiological,somatotropic,False,pituitary_hormone,readout,,somatotropic,
+IGF-1,M,physiological,somatotropic,False,peripheral_factor,readout,,somatotropic,
+Ghrelin,M,physiological,somatotropic,False,hormone,readout,multi-membership,somatotropic,
+Insulin,M,physiological,pancreatic,False,hormone,readout,,pancreas_metabolism,
+Glucagon,M,physiological,pancreatic,False,hormone,readout,,pancreas_metabolism,
+GLP-1,M,physiological,pancreatic,False,incretin,readout,,pancreas_metabolism,
+GIP,M,physiological,pancreatic,False,incretin,readout,,pancreas_metabolism,
+Amylin,M,physiological,pancreatic,False,hormone,readout,,pancreas_metabolism,
+protein_load,P,physiological,metabolic,False,flow,,dietary protein intake,pancreas_metabolism,
+Prolactin,M,physiological,prolactin,False,pituitary_hormone,readout,first inhibitory loop (dopamine),gonadotropic_reproductive,
+GnRH,M,physiological,gonadotropic,False,hypothalamic_hormone,readout,,gonadotropic_reproductive,
+LH,M,physiological,gonadotropic,False,pituitary_hormone,readout,,gonadotropic_reproductive,
+FSH,M,physiological,gonadotropic,False,pituitary_hormone,readout,,gonadotropic_reproductive,
+Inhibin,M,physiological,gonadotropic,False,hormone,readout,,gonadotropic_reproductive,
+Activin,M,physiological,gonadotropic,False,hormone,readout,,gonadotropic_reproductive,
+Testosterone,M,physiological,gonadotropic,False,peripheral_hormone,readout,,gonadotropic_reproductive,
+Estradiol,M,physiological,gonadotropic,False,peripheral_hormone,readout,,gonadotropic_reproductive,
+Progesterone,M,physiological,gonadotropic,False,peripheral_hormone,readout,,gonadotropic_reproductive,
+DHT,M,physiological,gonadotropic,False,peripheral_hormone,readout,,gonadotropic_reproductive,
+5-alpha-reductase,M,physiological,gonadotropic,False,enzyme,readout,enzyme node,gonadotropic_reproductive,
+Aromatase,M,physiological,gonadotropic,False,enzyme,readout,enzyme node,gonadotropic_reproductive,
+Androstenedione,M,physiological,gonadotropic,False,intermediate,readout,full node since v1.0: DHEA -> androstenedione -> testosterone / estrone,gonadotropic_reproductive,
+Acetylcholine,M,physiological,neurotransmitters,False,neurotransmitter,readout,piSigma,autonomic,
+Noradrenaline,M,physiological,neurotransmitters,False,neurotransmitter,readout,alpha/beta Sigma,autonomic,
+Adrenaline,M,physiological,neurotransmitters,False,neurohormone,readout,betaSigma,autonomic,
+Dopamine,M,physiological,neurotransmitters,False,neurotransmitter,readout,multi-membership; central alphaSigma + PIF,neuro_thermoregulation,
+Serotonin,M,physiological,neurotransmitters,False,neurotransmitter,readout,AMBIGUOUS: cited as multi-membership (central piSigma) but not enumerated as a node,neuro_thermoregulation,
+Nitric oxide,M,physiological,vascular_volume,False,gasotransmitter,internal,endothelial vasodilator (cGMP); plant target,cardiovascular,
+eNOS,M,physiological,vascular_volume,False,enzyme,internal,produces NO; induction target (eNOS -> Nitric oxide),cardiovascular,
+Endothelin-1,M,physiological,vascular_volume,False,peptide,internal,vasoconstrictor (ETA),cardiovascular,
+Vasopressin,M,physiological,vascular_volume,False,hormone,internal,ADH; vascular V1 / renal V2,cardiovascular,
+ANP,M,physiological,vascular_volume,False,hormone,internal,atrial natriuretic peptide,cardiovascular,
+BNP,M,physiological,vascular_volume,False,hormone,internal,ventricular natriuretic peptide,cardiovascular,
+Bradykinin,M,physiological,vascular_volume,False,peptide,internal,vasodilator; ACE substrate (ACE -| Bradykinin),cardiovascular,
+Leptin,M,physiological,adipose,False,adipokine,internal,satiety; coupled to adiposity,pancreas_metabolism,
+Adiponectin,M,physiological,adipose,False,adipokine,internal,improves insulin sensitivity,pancreas_metabolism,
+Xanthine oxidase,M,physiological,metabolic_enzymes,False,enzyme,internal,purines -> urate + ROS,pancreas_metabolism,
+HMG-CoA reductase,M,physiological,metabolic_enzymes,False,enzyme,internal,cholesterol synthesis (statin target),pancreas_metabolism,
+Histamine,M,physiological,autacoids_eicosanoids,False,autacoid,internal,"mast cell; H1 bronchoconstriction, gastric secretion, vasodilation",inflammation_redox_tissue,
+Leukotriene B4,M,physiological,autacoids_eicosanoids,False,eicosanoid,internal,"5-LOX; bronchoconstriction, chemotaxis",inflammation_redox_tissue,
+CCK,M,physiological,enteroendocrine,False,hormone,internal,gallbladder contraction; relaxes sphincter of Oddi,digestive,
+Secretin,M,physiological,enteroendocrine,False,hormone,internal,choleresis/bicarbonate secretion,digestive,
+Gastrin,M,physiological,enteroendocrine,False,hormone,internal,stimulates gastric acid secretion,digestive,
+Motilin,M,physiological,enteroendocrine,False,hormone,internal,migrating motor complex,digestive,
+PYY,M,physiological,enteroendocrine,False,hormone,internal,satiety,digestive,
+GLP-2,M,physiological,enteroendocrine,False,hormone,internal,intestinal trophism/barrier,digestive,
+Prostaglandin E2,M,physiological,autacoids_eicosanoids,False,eicosanoid,internal,"COX; gastric cytoprotection, inhibits acid, inflammation",inflammation_redox_tissue,
+alpha-glucosidase,M,physiological,digestive_enzymes,False,enzyme,internal,carbohydrate digestion (acarbose target),digestive,
+alpha-amylase,M,physiological,digestive_enzymes,False,enzyme,internal,starch digestion,digestive,
+Lipase,M,physiological,digestive_enzymes,False,enzyme,internal,lipid digestion (orlistat target),digestive,
+NF-kB,M,physiological,inflammatory_mediators,False,transcription_factor,internal,pro-inflammatory transcription factor; activated by ROS,inflammation_redox_tissue,
+iNOS,M,physiological,inflammatory_mediators,False,enzyme,internal,inflammatory/nitrosative NO,inflammation_redox_tissue,
+COX-2,M,physiological,inflammatory_mediators,False,enzyme,internal,-> PGE2/TXA2 (NSAID target),inflammation_redox_tissue,
+5-LOX,M,physiological,inflammatory_mediators,False,enzyme,internal,-> leukotrienes,inflammation_redox_tissue,
+EPO,M,physiological,renal_hematopoietic,False,hormone,internal,erythropoietin,hematological,
+TPO,M,physiological,renal_hematopoietic,False,hormone,internal,thrombopoietin,hematological,
+Thrombin,M,physiological,hemostasis,False,enzyme,internal,coagulation cascade,hematological,
+tPA,M,physiological,hemostasis,False,enzyme,internal,plasminogen activator,hematological,
+Hepcidin,M,physiological,renal_hematopoietic,False,hormone,internal,master regulator of iron,hematological,
+Thromboxane,M,physiological,autacoids_eicosanoids,False,eicosanoid,internal,TXA2; pro-aggregant/vasoconstrictor,inflammation_redox_tissue,
+Prostacyclin,M,physiological,autacoids_eicosanoids,False,eicosanoid,internal,PGI2; anti-aggregant/vasodilator,inflammation_redox_tissue,
+GABA,M,physiological,neurotransmitters,False,neurotransmitter,internal,main inhibitory transmitter (GABA-A),neuro_thermoregulation,
+Glutamate,M,physiological,neurotransmitters,False,neurotransmitter,internal,main excitatory transmitter (NMDA/AMPA),neuro_thermoregulation,
+Melatonin,M,physiological,pineal,False,hormone,internal,circadian rhythm/sleep,neuro_thermoregulation,
+BDNF,M,physiological,neurotransmitters,False,neurotrophin,internal,plasticity/neuroprotection,neuro_thermoregulation,
+PTH,M,physiological,mineral_bone,False,hormone,internal,parathyroid hormone; mobilizes calcium,mineral_musculoskeletal,
+Calcitonin,M,physiological,mineral_bone,False,hormone,internal,inhibits bone resorption,mineral_musculoskeletal,
+Calcitriol,M,physiological,mineral_bone,False,hormone,internal,"1,25-(OH)2-D3; Ca absorption",mineral_musculoskeletal,
+Oxytocin,M,physiological,gonadotropic,False,hormone,internal,uterine contraction / milk ejection,gonadotropic_reproductive,
+TGF-beta,M,physiological,tissue_factors,False,growth_factor,internal,healing and fibrosis,inflammation_redox_tissue,
+alpha_sympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,alpha autonomic driver,autonomic,
+beta_sympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,beta autonomic driver,autonomic,
+parasympathetic,M,endobiogenic,autonomic,False,tone_construct,internal,parasympathetic driver,autonomic,
+blood_pressure,P,physiological,cardiovascular,True,state,,integrator,cardiovascular,
+cardiac_chronotropy,P,physiological,cardiovascular,False,state,,,cardiovascular,
+cardiac_inotropy,P,physiological,cardiovascular,False,parameter,,contractility,cardiovascular,
+cardiac_conduction,P,physiological,cardiovascular,False,parameter,,conduction/excitability; antiarrhythmic,cardiovascular,
+arterial_tone,P,physiological,cardiovascular,False,parameter,,peripheral resistance,cardiovascular,
+venous_tone,P,physiological,cardiovascular,False,parameter,,capacitance vessels,cardiovascular,
+capillary_permeability,P,physiological,cardiovascular,False,parameter,,capillary permeability (formerly capillary_resistance; signs inverted),cardiovascular,
+arterial_wall_integrity,P,physiological,cardiovascular,False,integrity,,,cardiovascular,
+myocardial_integrity,P,physiological,cardiovascular,False,integrity,,cardiotoxicity,cardiovascular,
+glomerular_filtration,P,physiological,renal,False,flow,,,renal,kidney
+water_excretion,P,physiological,renal,False,flow,,diuresis,renal,kidney
+sodium_excretion,P,physiological,renal,False,flow,,natriuresis,renal,kidney
+chloride_excretion,P,physiological,renal,False,flow,,,renal,kidney
+potassium_excretion,P,physiological,renal,False,flow,,,renal,kidney
+nitrogenous_waste_excretion,P,physiological,renal,False,flow,,related to ureagenesis,renal,kidney
+urate_excretion,P,physiological,renal,False,flow,,,renal,kidney
+urinary_pH,P,physiological,renal,False,state,,urinary acidification,renal,
+glomerular_barrier,P,physiological,renal,False,integrity,,,renal,
+renal_integrity,P,physiological,renal,False,integrity,,nephroprotection,renal,
+extracellular_volume,P,physiological,renal,False,state,,,renal,
+serum_sodium,P,physiological,renal,False,state,,,renal,
+serum_potassium,P,physiological,renal,False,state,,licorice case,renal,
+serum_chloride,P,physiological,renal,False,state,,,renal,
+plasma_osmolality,P,physiological,renal,False,state,,,renal,
+acid_base_status,P,physiological,renal,False,state,,,renal,
+ureteral_tone,P,physiological,renal,False,parameter,,renal colic / antispasmodic,renal,
+hepatocellular_integrity,P,physiological,hepatobiliary,False,integrity,,,hepatobiliary,
+bile_flow,P,physiological,hepatobiliary,False,flow,,cholestasis = ↓,hepatobiliary,liver
+gallbladder_emptying,P,physiological,hepatobiliary,False,flow,,cholagogue vs choleretic (bile_flow),hepatobiliary,liver
+biotransformation,P,physiological,hepatobiliary,False,flow,,phase I/II; CYP = channel,hepatobiliary,liver
+hepatic_synthesis,P,physiological,hepatobiliary,False,flow,,,hepatobiliary,
+ureagenesis,P,physiological,hepatobiliary,False,flow,,urea cycle; N disposal,hepatobiliary,liver
+biliary_tone,P,physiological,hepatobiliary,False,parameter,,biliary colic / antispasmodic,hepatobiliary,
+gastric_secretion,P,physiological,digestive,False,flow,,,digestive,
+gastric_mucosal_integrity,P,physiological,digestive,False,integrity,,,digestive,
+gi_motility,P,physiological,digestive,False,state,,transit; GI smooth-muscle tone,digestive,gut
+pancreatic_exocrine_secretion,P,physiological,digestive,False,flow,,enzymes/bicarbonate,digestive,
+appetite,P,physiological,digestive,False,state,,drive; leptin/ghrelin/PYY,digestive,
+carbohydrate_digestion,P,physiological,digestive,False,flow,,α-glucosidase/amylase (enzyme node),digestive,
+lipid_digestion,P,physiological,digestive,False,flow,,lipase (enzyme node),digestive,
+intestinal_barrier_permeability,P,physiological,digestive,False,parameter,,,digestive,
+salivation,P,physiological,digestive,False,flow,,,digestive,
+bronchial_tone,P,physiological,respiratory,False,parameter,,bronchodilation,respiratory,
+mucociliary_clearance,P,physiological,respiratory,False,flow,,expectorant/mucolytic,respiratory,lung
+cough_reflex,P,physiological,respiratory,False,parameter,,antitussive,respiratory,
+glycemia,P,physiological,metabolic,True,state,,integrator; insulin secretion lives in M (option A),pancreas_metabolism,
+hepatic_glucose_production,P,physiological,metabolic,False,flow,,,pancreas_metabolism,
+peripheral_glucose_uptake,P,physiological,metabolic,False,flow,,,pancreas_metabolism,
+insulin_sensitivity,P,physiological,metabolic,False,parameter,,,pancreas_metabolism,
+plasma_lipids,P,physiological,metabolic,True,state,,integrator,pancreas_metabolism,
+hepatic_lipid_content,P,physiological,metabolic,False,state,,steatosis,pancreas_metabolism,
+adiposity,P,physiological,metabolic,True,state,,integrator,pancreas_metabolism,
+energy_intake,P,physiological,metabolic,False,flow,,,pancreas_metabolism,
+energy_expenditure,P,physiological,metabolic,False,flow,,,pancreas_metabolism,
+serum_urate,P,physiological,metabolic,False,state,,purines,pancreas_metabolism,
+urate_production,P,physiological,metabolic,False,flow,,xanthine oxidase,pancreas_metabolism,
+antioxidant_capacity,P,physiological,redox,False,state,,instantiate per compartment,inflammation_redox_tissue,
+oxidative_damage,P,physiological,redox,False,integrity,,instantiate per compartment,inflammation_redox_tissue,
+acute_inflammation,P,physiological,inflammation,False,state,,edema = channel,inflammation_redox_tissue,
+chronic_inflammation,P,physiological,inflammation,False,state,,,inflammation_redox_tissue,
+immune_effector_activity,P,physiological,inflammation,False,state,,,inflammation_redox_tissue,
+adaptive_immune_activity,P,physiological,inflammation,False,state,,,inflammation_redox_tissue,
+allergic_response,P,physiological,inflammation,False,state,,IgE/mast cell; antihistamine,inflammation_redox_tissue,
+body_temperature_setpoint,P,physiological,thermoregulation,False,state,,hypothalamic homeostasis; fever = set-point shift,neuro_thermoregulation,
+sweating,P,physiological,thermoregulation,False,flow,,thermoregulation effector,neuro_thermoregulation,skin
+erythropoiesis,P,physiological,hematological,False,flow,,,hematological,
+leukopoiesis,P,physiological,hematological,False,flow,,white cell series,hematological,
+thrombopoiesis,P,physiological,hematological,False,flow,,,hematological,
+coagulation,P,physiological,hematological,False,state,,,hematological,
+platelet_aggregation,P,physiological,hematological,False,parameter,,anti-aggregant (function),hematological,
+fibrinolysis,P,physiological,hematological,False,flow,,,hematological,
+iron_status,P,physiological,hematological,False,state,,,hematological,
+erythrocyte_integrity,P,physiological,hematological,False,integrity,,,hematological,
+tissue_repair,P,physiological,tissue,False,flow,,wound closure/epithelialization,inflammation_redox_tissue,
+matrix_deposition,P,physiological,tissue,False,integrity,,locus: skin wound (repair) / organ (fibrosis),inflammation_redox_tissue,
+cell_proliferation,P,physiological,tissue,False,flow,,cross-cutting cellular process,inflammation_redox_tissue,
+skeletal_muscle_tone,P,physiological,musculoskeletal,False,parameter,,,mineral_musculoskeletal,
+bone_mass,P,physiological,musculoskeletal,False,state,,bone remodeling,mineral_musculoskeletal,
+bone_formation,P,physiological,musculoskeletal,False,flow,,,mineral_musculoskeletal,
+bone_resorption,P,physiological,musculoskeletal,False,flow,,,mineral_musculoskeletal,
+nociception,P,physiological,neurobehavioral,False,state,,,neuro_thermoregulation,
+sleep,P,physiological,neurobehavioral,False,state,,sedative/hypnotic,neuro_thermoregulation,
+affect,P,physiological,neurobehavioral,False,state,,,neuro_thermoregulation,
+anxiety,P,physiological,neurobehavioral,False,state,,,neuro_thermoregulation,
+seizure_threshold,P,physiological,neurobehavioral,False,parameter,,seizure threshold,neuro_thermoregulation,
+neuronal_integrity,P,physiological,neurobehavioral,False,integrity,,neuroprotection,neuro_thermoregulation,
+nerve_conduction,P,physiological,neurobehavioral,False,parameter,,local nerve conduction; neuropathy,neuro_thermoregulation,
+cognition_memory,P,physiological,neurobehavioral,False,state,,,neuro_thermoregulation,
+locomotor_activity,P,physiological,neurobehavioral,False,state,,,neuro_thermoregulation,
+spermatogenesis,P,physiological,reproductive,False,flow,,,gonadotropic_reproductive,
+uterine_tone,P,physiological,reproductive,False,parameter,,dysmenorrhea/antispasmodic; emmenagogue,gonadotropic_reproductive,
+lactation,P,physiological,reproductive,False,flow,,,gonadotropic_reproductive,
+tumor_burden,endpoint,physiological,endpoint,False,endpoint,,not a host process,endpoint,
+microbial_load,endpoint,physiological,endpoint,False,endpoint,,not a host process,endpoint,
+adaptation_to_stress,P,endobiogenic,terrain,False,state,,,terrain,
+central_adaptation_response,P,endobiogenic,terrain,False,state,,,terrain,
+resilience,P,endobiogenic,terrain,False,state,,,terrain,
+calm_alertness,P,endobiogenic,terrain,False,state,,,terrain,
+focus,P,endobiogenic,terrain,False,state,,,terrain,
+creativity,P,endobiogenic,terrain,False,state,,,terrain,
+irritability,P,endobiogenic,terrain,False,state,,,terrain,
+salt_craving,P,endobiogenic,terrain,False,state,,,terrain,
+Nrf2,M,physiological,redox,False,transcription_factor,internal,master antioxidant regulator (ARE),inflammation_redox_tissue,
+ROS,M,physiological,redox,False,reactive_species,internal,reactive oxygen species,inflammation_redox_tissue,
+Estrone,M,physiological,gonadotropic,False,peripheral_hormone,internal,estrone; aromatization of androstenedione,gonadotropic_reproductive,
+Cysteinyl leukotrienes,M,physiological,autacoids_eicosanoids,False,eicosanoid,internal,"LTC4/D4/E4 via 5-LOX; bronchoconstriction, permeability",inflammation_redox_tissue,
+COX-1,M,physiological,inflammatory_mediators,False,enzyme,internal,"constitutive; -> platelet TXA2, gastric PGE2 (NSAID target)",inflammation_redox_tissue,
+NO_iNOS,M,physiological,inflammatory_mediators,False,reactive_species,internal,NO from iNOS; nitrosative damage (peroxynitrite); split from Nitric oxide (eNOS) by the compartment rule,inflammation_redox_tissue,
+FGF23,M,physiological,mineral_bone,False,hormone,internal,osteocytic phosphatonin,mineral_musculoskeletal,
+sympathetic_tone,P,physiological,autonomic,False,state,,sympathetic outflow (baroreflex effector),autonomic,
+vagal_tone,P,physiological,autonomic,False,state,,vagal outflow (baroreflex effector),autonomic,
+alveolar_ventilation,P,physiological,respiratory,False,flow,,alveolar ventilation,respiratory,lung
+tissue_oxygenation,P,physiological,respiratory,False,state,,tissue oxygenation,respiratory,
+heat_production,P,physiological,thermoregulation,False,flow,,heat production,neuro_thermoregulation,
+core_body_temperature,P,physiological,thermoregulation,False,state,,core temperature,neuro_thermoregulation,
+calcium_absorption,P,physiological,mineral,False,flow,,intestinal Ca absorption,mineral_musculoskeletal,
+phosphate_absorption,P,physiological,mineral,False,flow,,intestinal phosphate absorption,mineral_musculoskeletal,
+calcium_excretion,P,physiological,mineral,False,flow,,renal Ca excretion,mineral_musculoskeletal,kidney
+phosphate_excretion,P,physiological,mineral,False,flow,,renal phosphate excretion,mineral_musculoskeletal,kidney
+serum_calcium,P,physiological,mineral,False,state,,serum calcium,mineral_musculoskeletal,
+serum_phosphate,P,physiological,mineral,False,state,,serum phosphate,mineral_musculoskeletal,
