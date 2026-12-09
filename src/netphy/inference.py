@@ -7,7 +7,6 @@ Modes:
 -abductive: from a peripheral observation, trace upstream to its candidate regulators (main mode given evidence from systematic review). 
 -footprint: from a set of pertubation of each plant, integrate their signed path acroos the network (M sources forward, P sources abductive).
 -metrics: structural exploration (centrality, connectivity, communities, feedback loops).
-
 '''
 
 
@@ -45,9 +44,9 @@ def _propagation_edges(G, node, reverse=False):
         yield (nbr, data)
 
 def _enumerate_paths(G, src, cutoff=6, reverse=False):
-    '''Enumerate simple paths, from source (src) to cutoff hops (DFS), 
+    '''Enumerate simple paths, from source (src) to cutoff hops, using depth first search (DFS), 
     Accumulates the product of signs and worst (max), grade. reverse=True walks upstream.
-    Returns: a list of (target, sign, worst_grade, hops, path) one entry per reachable node.
+    Returns: a list of tuples [(target, sign, worst_grade, hops, path), ...] one tuple per path per reachable node.
     '''
     results = []
     #stack = [(node, sign_acum, worst_acum, [path], {nodes visited})]
@@ -68,14 +67,14 @@ def _enumerate_paths(G, src, cutoff=6, reverse=False):
 
 ##
 def forward(G, src, cutoff=6):
-    '''Forward propagation from source (src), keeping the best path per target.
+    '''Forward propagation from source (src), keeping the best path per target (tgt).
     Best = lowest worst_grade, then fewest hops. 
     Returns: dict {target: {sign, grade, hops, path}}
     '''
     best = {}
     for (tgt, sign, worst, hops, path) in _enumerate_paths(G, src, cutoff):
-        cand = (worst, hops)
-        if tgt not in best or cand < best[tgt][0]:
+        cand = (worst, hops) #grade, hops
+        if tgt not in best or cand < best[tgt][0]: #lowest worst_grade, then fewest hops
             best[tgt] = (cand, sign, worst, hops, path)
     for k in best.keys():
         c, s, w, h, p = best[k]
@@ -93,7 +92,7 @@ def abductive(G, observed, cutoff=6):
     for (upstream, sign, worst, hops, path) in routes:
         candidates[upstream].append({"sign":sign, "grade":worst, "hops":hops, "path":path})
     immediate_inputs = len(list(_propagation_edges(G, observed, reverse=True)))
-    return {"Immediate inputs": immediate_inputs, "candidates": dict(candidates)}
+    return {"immediate_inputs": immediate_inputs, "candidates": dict(candidates)}
 
 
 def footprint(G, perturbations, cutoff=5, max_grade=3):
@@ -123,8 +122,8 @@ def footprint(G, perturbations, cutoff=5, max_grade=3):
             d["paths"].append(path)
     for tgt in dict_footprint:
         d = dict_footprint[tgt]
-        d["net"] = next(iter(d["signs"])) if len(d["signs"]) == 1 else 0
-    return {"footprint": dict(dict_footprint), "missing nodes": missing}
+        d["net"] = next(iter(d["sign"])) if len(d["sign"]) == 1 else 0
+    return {"footprint": dict(dict_footprint), "missing_nodes": missing}
 
 
 def metrics(G):
